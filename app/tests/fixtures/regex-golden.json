@@ -1,0 +1,1326 @@
+[
+  {
+    "kind": "number",
+    "input": "",
+    "round": false,
+    "ord": ""
+  },
+  {
+    "kind": "number",
+    "input": "abc",
+    "round": false,
+    "ord": ""
+  },
+  {
+    "kind": "number",
+    "input": "0",
+    "round": false,
+    "ord": ""
+  },
+  {
+    "kind": "number",
+    "input": "0",
+    "round": true,
+    "ord": "."
+  },
+  {
+    "kind": "number",
+    "input": "5",
+    "round": false,
+    "ord": "([5-9]|\\d..?)"
+  },
+  {
+    "kind": "number",
+    "input": "5",
+    "round": true,
+    "ord": "."
+  },
+  {
+    "kind": "number",
+    "input": "9",
+    "round": false,
+    "ord": "([9-9]|\\d..?)"
+  },
+  {
+    "kind": "number",
+    "input": "10",
+    "round": false,
+    "ord": "([1-9].|\\d..)"
+  },
+  {
+    "kind": "number",
+    "input": "12",
+    "round": false,
+    "ord": "(1[2-9]|[2-9].|\\d..)"
+  },
+  {
+    "kind": "number",
+    "input": "25",
+    "round": false,
+    "ord": "(2[5-9]|[3-9].|\\d..)"
+  },
+  {
+    "kind": "number",
+    "input": "80",
+    "round": false,
+    "ord": "([8-9].|\\d..)"
+  },
+  {
+    "kind": "number",
+    "input": "85",
+    "round": false,
+    "ord": "(8[5-9]|[9-9].|\\d..)"
+  },
+  {
+    "kind": "number",
+    "input": "90",
+    "round": false,
+    "ord": "([9-9].|\\d..)"
+  },
+  {
+    "kind": "number",
+    "input": "95",
+    "round": false,
+    "ord": "(9[5-9]|\\d..)"
+  },
+  {
+    "kind": "number",
+    "input": "99",
+    "round": false,
+    "ord": "(9[9-9]|\\d..)"
+  },
+  {
+    "kind": "number",
+    "input": "100",
+    "round": false,
+    "ord": "[1-9].."
+  },
+  {
+    "kind": "number",
+    "input": "150",
+    "round": false,
+    "ord": "(1[5-9].|[2-9]..)"
+  },
+  {
+    "kind": "number",
+    "input": "999",
+    "round": false,
+    "ord": "999"
+  },
+  {
+    "kind": "number",
+    "input": "150",
+    "round": true,
+    "ord": "(1[5-9].|[2-9]..)"
+  },
+  {
+    "kind": "number",
+    "input": "87",
+    "round": true,
+    "ord": "([8-9].|\\d..)"
+  },
+  {
+    "kind": "number",
+    "input": "1234",
+    "round": false,
+    "ord": "(1(2[3-9]|[3-9].)|[2-9]..)"
+  },
+  {
+    "kind": "range",
+    "lo": "",
+    "hi": "10",
+    "round": false,
+    "range": "",
+    "bounded": "\\("
+  },
+  {
+    "kind": "range",
+    "lo": "1",
+    "hi": "",
+    "round": false,
+    "range": "",
+    "bounded": "([1-9]|\\d\\d\\d?)\\("
+  },
+  {
+    "kind": "range",
+    "lo": "5",
+    "hi": "9",
+    "round": false,
+    "range": "[5-9]",
+    "bounded": "[5-9]\\("
+  },
+  {
+    "kind": "range",
+    "lo": "0",
+    "hi": "9",
+    "round": false,
+    "range": ".",
+    "bounded": "\\d\\("
+  },
+  {
+    "kind": "range",
+    "lo": "10",
+    "hi": "99",
+    "round": false,
+    "range": "[1-9].",
+    "bounded": "[1-9]\\d\\("
+  },
+  {
+    "kind": "range",
+    "lo": "25",
+    "hi": "75",
+    "round": false,
+    "range": "(2[5-9]|[3-6].|7[0-5])",
+    "bounded": "(2[5-9]|[3-6]\\d|7[0-5])\\("
+  },
+  {
+    "kind": "range",
+    "lo": "50",
+    "hi": "10",
+    "round": false,
+    "range": "",
+    "bounded": "([5-9]\\d|\\d\\d\\d)\\("
+  },
+  {
+    "kind": "range",
+    "lo": "1",
+    "hi": "100",
+    "round": false,
+    "range": "",
+    "bounded": "([1-9]|\\d\\d\\d?)\\("
+  },
+  {
+    "kind": "range",
+    "lo": "13",
+    "hi": "47",
+    "round": true,
+    "range": "([1-3].|40)",
+    "bounded": "([1-3]\\d|40)\\("
+  },
+  {
+    "kind": "range",
+    "lo": "80",
+    "hi": "99",
+    "round": false,
+    "range": "[8-9].",
+    "bounded": "[8-9]\\d\\("
+  },
+  {
+    "kind": "range",
+    "lo": "1",
+    "hi": "1",
+    "round": false,
+    "range": "1",
+    "bounded": "1\\("
+  },
+  {
+    "kind": "range",
+    "lo": "10",
+    "hi": "16",
+    "round": false,
+    "range": "1[0-6]",
+    "bounded": "1[0-6]\\("
+  },
+  {
+    "kind": "range",
+    "lo": "3",
+    "hi": "7",
+    "round": false,
+    "range": "[3-7]",
+    "bounded": "[3-7]\\("
+  },
+  {
+    "kind": "rarity",
+    "n": false,
+    "m": false,
+    "r": false,
+    "ord": ""
+  },
+  {
+    "kind": "rarity",
+    "n": true,
+    "m": false,
+    "r": false,
+    "ord": "\u0022y: n\u0022"
+  },
+  {
+    "kind": "rarity",
+    "n": false,
+    "m": true,
+    "r": false,
+    "ord": "\u0022y: m\u0022"
+  },
+  {
+    "kind": "rarity",
+    "n": false,
+    "m": false,
+    "r": true,
+    "ord": "\u0022y: r\u0022"
+  },
+  {
+    "kind": "rarity",
+    "n": true,
+    "m": true,
+    "r": false,
+    "ord": "\u0022y: (n|m)\u0022"
+  },
+  {
+    "kind": "rarity",
+    "n": false,
+    "m": true,
+    "r": true,
+    "ord": "\u0022y: (m|r)\u0022"
+  },
+  {
+    "kind": "rarity",
+    "n": true,
+    "m": true,
+    "r": true,
+    "ord": ""
+  },
+  {
+    "kind": "tablet",
+    "types": [],
+    "uses": 0,
+    "ord": "\u0022y: r\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [],
+    "uses": 5,
+    "ord": "\u0022y: r\u0022 \u0022([5-9]|1[0-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [],
+    "uses": 9,
+    "ord": "\u0022y: r\u0022 \u0022(9|1[0-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [],
+    "uses": 12,
+    "ord": "\u0022y: r\u0022 \u0022(1[2-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [],
+    "uses": 18,
+    "ord": "\u0022y: r\u0022 \u0022(1[8-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [],
+    "uses": 19,
+    "ord": "\u0022y: r\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Ritual"
+    ],
+    "uses": 0,
+    "ord": "\u0022y: r\u0022 \u0022tual\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Ritual"
+    ],
+    "uses": 5,
+    "ord": "\u0022y: r\u0022 \u0022tual\u0022 \u0022([5-9]|1[0-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Ritual"
+    ],
+    "uses": 9,
+    "ord": "\u0022y: r\u0022 \u0022tual\u0022 \u0022(9|1[0-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Ritual"
+    ],
+    "uses": 12,
+    "ord": "\u0022y: r\u0022 \u0022tual\u0022 \u0022(1[2-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Ritual"
+    ],
+    "uses": 18,
+    "ord": "\u0022y: r\u0022 \u0022tual\u0022 \u0022(1[8-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Ritual"
+    ],
+    "uses": 19,
+    "ord": "\u0022y: r\u0022 \u0022tual\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Ritual",
+      "Breach"
+    ],
+    "uses": 0,
+    "ord": "\u0022y: r\u0022 \u0022(tual|eac)\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Ritual",
+      "Breach"
+    ],
+    "uses": 5,
+    "ord": "\u0022y: r\u0022 \u0022(tual|eac)\u0022 \u0022([5-9]|1[0-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Ritual",
+      "Breach"
+    ],
+    "uses": 9,
+    "ord": "\u0022y: r\u0022 \u0022(tual|eac)\u0022 \u0022(9|1[0-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Ritual",
+      "Breach"
+    ],
+    "uses": 12,
+    "ord": "\u0022y: r\u0022 \u0022(tual|eac)\u0022 \u0022(1[2-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Ritual",
+      "Breach"
+    ],
+    "uses": 18,
+    "ord": "\u0022y: r\u0022 \u0022(tual|eac)\u0022 \u0022(1[8-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Ritual",
+      "Breach"
+    ],
+    "uses": 19,
+    "ord": "\u0022y: r\u0022 \u0022(tual|eac)\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "nonsense"
+    ],
+    "uses": 0,
+    "ord": "\u0022y: r\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "nonsense"
+    ],
+    "uses": 5,
+    "ord": "\u0022y: r\u0022 \u0022([5-9]|1[0-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "nonsense"
+    ],
+    "uses": 9,
+    "ord": "\u0022y: r\u0022 \u0022(9|1[0-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "nonsense"
+    ],
+    "uses": 12,
+    "ord": "\u0022y: r\u0022 \u0022(1[2-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "nonsense"
+    ],
+    "uses": 18,
+    "ord": "\u0022y: r\u0022 \u0022(1[8-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "nonsense"
+    ],
+    "uses": 19,
+    "ord": "\u0022y: r\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Irradiated",
+      "Ritual",
+      "Delirium",
+      "Breach",
+      "Abyss",
+      "Temple",
+      "Overseer"
+    ],
+    "uses": 0,
+    "ord": "\u0022y: r\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Irradiated",
+      "Ritual",
+      "Delirium",
+      "Breach",
+      "Abyss",
+      "Temple",
+      "Overseer"
+    ],
+    "uses": 5,
+    "ord": "\u0022y: r\u0022 \u0022([5-9]|1[0-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Irradiated",
+      "Ritual",
+      "Delirium",
+      "Breach",
+      "Abyss",
+      "Temple",
+      "Overseer"
+    ],
+    "uses": 9,
+    "ord": "\u0022y: r\u0022 \u0022(9|1[0-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Irradiated",
+      "Ritual",
+      "Delirium",
+      "Breach",
+      "Abyss",
+      "Temple",
+      "Overseer"
+    ],
+    "uses": 12,
+    "ord": "\u0022y: r\u0022 \u0022(1[2-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Irradiated",
+      "Ritual",
+      "Delirium",
+      "Breach",
+      "Abyss",
+      "Temple",
+      "Overseer"
+    ],
+    "uses": 18,
+    "ord": "\u0022y: r\u0022 \u0022(1[8-8]) us\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "tablet",
+    "types": [
+      "Irradiated",
+      "Ritual",
+      "Delirium",
+      "Breach",
+      "Abyss",
+      "Temple",
+      "Overseer"
+    ],
+    "uses": 19,
+    "ord": "\u0022y: r\u0022 \u0022a chaos\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      0,
+      0
+    ],
+    "revives": [
+      0,
+      6
+    ],
+    "ord": ""
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      0,
+      0
+    ],
+    "revives": [
+      2,
+      2
+    ],
+    "ord": "\u0022le: 2\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      0,
+      0
+    ],
+    "revives": [
+      1,
+      2
+    ],
+    "ord": "\u0022le: [12]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      0,
+      0
+    ],
+    "revives": [
+      3,
+      6
+    ],
+    "ord": "\u0022le: [3-6]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      0,
+      0
+    ],
+    "revives": [
+      5,
+      2
+    ],
+    "ord": ""
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      16
+    ],
+    "revives": [
+      0,
+      6
+    ],
+    "ord": ""
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      16
+    ],
+    "revives": [
+      2,
+      2
+    ],
+    "ord": "\u0022le: 2\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      16
+    ],
+    "revives": [
+      1,
+      2
+    ],
+    "ord": "\u0022le: [12]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      16
+    ],
+    "revives": [
+      3,
+      6
+    ],
+    "ord": "\u0022le: [3-6]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      16
+    ],
+    "revives": [
+      5,
+      2
+    ],
+    "ord": ""
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      15,
+      16
+    ],
+    "revives": [
+      0,
+      6
+    ],
+    "ord": "\u00221[56]\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      15,
+      16
+    ],
+    "revives": [
+      2,
+      2
+    ],
+    "ord": "\u00221[56]\\)\u0022 \u0022le: 2\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      15,
+      16
+    ],
+    "revives": [
+      1,
+      2
+    ],
+    "ord": "\u00221[56]\\)\u0022 \u0022le: [12]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      15,
+      16
+    ],
+    "revives": [
+      3,
+      6
+    ],
+    "ord": "\u00221[56]\\)\u0022 \u0022le: [3-6]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      15,
+      16
+    ],
+    "revives": [
+      5,
+      2
+    ],
+    "ord": "\u00221[56]\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      1
+    ],
+    "revives": [
+      0,
+      6
+    ],
+    "ord": "\u0022r 1\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      1
+    ],
+    "revives": [
+      2,
+      2
+    ],
+    "ord": "\u0022r 1\\)\u0022 \u0022le: 2\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      1
+    ],
+    "revives": [
+      1,
+      2
+    ],
+    "ord": "\u0022r 1\\)\u0022 \u0022le: [12]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      1
+    ],
+    "revives": [
+      3,
+      6
+    ],
+    "ord": "\u0022r 1\\)\u0022 \u0022le: [3-6]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      1
+    ],
+    "revives": [
+      5,
+      2
+    ],
+    "ord": "\u0022r 1\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      3
+    ],
+    "revives": [
+      0,
+      6
+    ],
+    "ord": "\u0022r [1-3]\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      3
+    ],
+    "revives": [
+      2,
+      2
+    ],
+    "ord": "\u0022r [1-3]\\)\u0022 \u0022le: 2\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      3
+    ],
+    "revives": [
+      1,
+      2
+    ],
+    "ord": "\u0022r [1-3]\\)\u0022 \u0022le: [12]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      3
+    ],
+    "revives": [
+      3,
+      6
+    ],
+    "ord": "\u0022r [1-3]\\)\u0022 \u0022le: [3-6]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      1,
+      3
+    ],
+    "revives": [
+      5,
+      2
+    ],
+    "ord": "\u0022r [1-3]\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      5,
+      9
+    ],
+    "revives": [
+      0,
+      6
+    ],
+    "ord": "\u0022r [5-9]\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      5,
+      9
+    ],
+    "revives": [
+      2,
+      2
+    ],
+    "ord": "\u0022r [5-9]\\)\u0022 \u0022le: 2\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      5,
+      9
+    ],
+    "revives": [
+      1,
+      2
+    ],
+    "ord": "\u0022r [5-9]\\)\u0022 \u0022le: [12]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      5,
+      9
+    ],
+    "revives": [
+      3,
+      6
+    ],
+    "ord": "\u0022r [5-9]\\)\u0022 \u0022le: [3-6]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      5,
+      9
+    ],
+    "revives": [
+      5,
+      2
+    ],
+    "ord": "\u0022r [5-9]\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      10,
+      12
+    ],
+    "revives": [
+      0,
+      6
+    ],
+    "ord": "\u00221[012]\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      10,
+      12
+    ],
+    "revives": [
+      2,
+      2
+    ],
+    "ord": "\u00221[012]\\)\u0022 \u0022le: 2\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      10,
+      12
+    ],
+    "revives": [
+      1,
+      2
+    ],
+    "ord": "\u00221[012]\\)\u0022 \u0022le: [12]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      10,
+      12
+    ],
+    "revives": [
+      3,
+      6
+    ],
+    "ord": "\u00221[012]\\)\u0022 \u0022le: [3-6]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      10,
+      12
+    ],
+    "revives": [
+      5,
+      2
+    ],
+    "ord": "\u00221[012]\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      14,
+      16
+    ],
+    "revives": [
+      0,
+      6
+    ],
+    "ord": "\u00221[456]\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      14,
+      16
+    ],
+    "revives": [
+      2,
+      2
+    ],
+    "ord": "\u00221[456]\\)\u0022 \u0022le: 2\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      14,
+      16
+    ],
+    "revives": [
+      1,
+      2
+    ],
+    "ord": "\u00221[456]\\)\u0022 \u0022le: [12]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      14,
+      16
+    ],
+    "revives": [
+      3,
+      6
+    ],
+    "ord": "\u00221[456]\\)\u0022 \u0022le: [3-6]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      14,
+      16
+    ],
+    "revives": [
+      5,
+      2
+    ],
+    "ord": "\u00221[456]\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      10,
+      5
+    ],
+    "revives": [
+      0,
+      6
+    ],
+    "ord": ""
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      10,
+      5
+    ],
+    "revives": [
+      2,
+      2
+    ],
+    "ord": "\u0022le: 2\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      10,
+      5
+    ],
+    "revives": [
+      1,
+      2
+    ],
+    "ord": "\u0022le: [12]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      10,
+      5
+    ],
+    "revives": [
+      3,
+      6
+    ],
+    "ord": "\u0022le: [3-6]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      10,
+      5
+    ],
+    "revives": [
+      5,
+      2
+    ],
+    "ord": ""
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      3,
+      7
+    ],
+    "revives": [
+      0,
+      6
+    ],
+    "ord": "\u0022r [3-7]\\)\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      3,
+      7
+    ],
+    "revives": [
+      2,
+      2
+    ],
+    "ord": "\u0022r [3-7]\\)\u0022 \u0022le: 2\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      3,
+      7
+    ],
+    "revives": [
+      1,
+      2
+    ],
+    "ord": "\u0022r [3-7]\\)\u0022 \u0022le: [12]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      3,
+      7
+    ],
+    "revives": [
+      3,
+      6
+    ],
+    "ord": "\u0022r [3-7]\\)\u0022 \u0022le: [3-6]\u0022"
+  },
+  {
+    "kind": "waystone",
+    "tier": [
+      3,
+      7
+    ],
+    "revives": [
+      5,
+      2
+    ],
+    "ord": "\u0022r [3-7]\\)\u0022"
+  },
+  {
+    "kind": "waystone_flags",
+    "corrupted": true,
+    "uncorrupted": false,
+    "delirious": false,
+    "ord": "\u0022corr\u0022"
+  },
+  {
+    "kind": "waystone_flags",
+    "corrupted": false,
+    "uncorrupted": true,
+    "delirious": false,
+    "ord": "\u0022!corr\u0022"
+  },
+  {
+    "kind": "waystone_flags",
+    "corrupted": false,
+    "uncorrupted": false,
+    "delirious": false,
+    "ord": ""
+  },
+  {
+    "kind": "waystone_flags",
+    "corrupted": true,
+    "uncorrupted": true,
+    "delirious": false,
+    "ord": ""
+  },
+  {
+    "kind": "waystone_flags",
+    "corrupted": false,
+    "uncorrupted": false,
+    "delirious": true,
+    "ord": "\u0022delir\u0022"
+  },
+  {
+    "kind": "waystone_flags",
+    "corrupted": true,
+    "uncorrupted": false,
+    "delirious": true,
+    "ord": "\u0022delir\u0022 \u0022corr\u0022"
+  },
+  {
+    "kind": "waystone_mods",
+    "wanted": [],
+    "unwanted": [],
+    "match": "any",
+    "ord": ""
+  },
+  {
+    "kind": "waystone_mods",
+    "wanted": [
+      "a chaos"
+    ],
+    "unwanted": [],
+    "match": "any",
+    "ord": "\u0022a chaos\u0022"
+  },
+  {
+    "kind": "waystone_mods",
+    "wanted": [
+      "a chaos",
+      "s of it"
+    ],
+    "unwanted": [],
+    "match": "any",
+    "ord": "\u0022a chaos|s of it\u0022"
+  },
+  {
+    "kind": "waystone_mods",
+    "wanted": [
+      "a chaos",
+      "s of it"
+    ],
+    "unwanted": [],
+    "match": "all",
+    "ord": "\u0022a chaos\u0022 \u0022s of it\u0022"
+  },
+  {
+    "kind": "waystone_mods",
+    "wanted": [],
+    "unwanted": [
+      "a chaos",
+      "s of it"
+    ],
+    "match": "any",
+    "ord": "\u0022!a chaos|s of it\u0022"
+  },
+  {
+    "kind": "waystone_mods",
+    "wanted": [
+      "a chaos"
+    ],
+    "unwanted": [
+      "s of it"
+    ],
+    "match": "any",
+    "ord": "\u0022a chaos\u0022 \u0022!s of it\u0022"
+  },
+  {
+    "kind": "value_prefix",
+    "lo": "",
+    "hi": "80",
+    "round": false,
+    "ord": "\u0022(1[5-9]|20)\\(.*a chaos\u0022"
+  },
+  {
+    "kind": "value_prefix",
+    "lo": "",
+    "hi": "80",
+    "round": true,
+    "ord": "\u0022(1\\d|20)\\(.*a chaos\u0022"
+  },
+  {
+    "kind": "value_prefix",
+    "lo": "",
+    "hi": "5",
+    "round": false,
+    "ord": "\u0022(1[5-9]|20)\\(.*a chaos\u0022"
+  },
+  {
+    "kind": "vendor",
+    "terms": [],
+    "cond": "ANY",
+    "ord": ""
+  },
+  {
+    "kind": "vendor",
+    "terms": [
+      "fi.\u002Bres"
+    ],
+    "cond": "ANY",
+    "ord": "\u0022fi.\u002Bres\u0022"
+  },
+  {
+    "kind": "vendor",
+    "terms": [
+      "fi.\u002Bres",
+      "co.\u002Bres"
+    ],
+    "cond": "ANY",
+    "ord": "\u0022fi.\u002Bres|co.\u002Bres\u0022"
+  },
+  {
+    "kind": "vendor",
+    "terms": [
+      "fi.\u002Bres",
+      "co.\u002Bres"
+    ],
+    "cond": "AND",
+    "ord": "\u0022fi.\u002Bres\u0022 \u0022co.\u002Bres\u0022"
+  },
+  {
+    "kind": "vendor",
+    "terms": [
+      "mov",
+      "MOV",
+      " ",
+      ""
+    ],
+    "cond": "ANY",
+    "ord": "\u0022mov\u0022"
+  },
+  {
+    "kind": "vendor",
+    "terms": [
+      "fi.\u002Bres"
+    ],
+    "cond": "",
+    "ord": "\u0022fi.\u002Bres\u0022"
+  },
+  {
+    "kind": "custom_text",
+    "ord": "\u0022y: r\u0022 \u0022tual\u0022 \u0022cha\u0022"
+  }
+]

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding>
+	<Build level="87" className="Ranger" ascendClassName="Deadeye" mainSocketGroup="1" targetVersion="2_0"/>
+	<Tree activeSpec="1">
+		<Spec treeVersion="0_5" nodes="1234,5678,9012,3456,7890,2468,1357" />
+	</Tree>
+	<Skills>
+		<Skill enabled="true" label="Lightning Arrow">
+			<Gem nameSpec="Lightning Arrow" level="20" quality="20" enabled="true"/>
+			<Gem nameSpec="Added Lightning Damage" level="20" quality="20" enabled="true"/>
+		</Skill>
+		<Skill enabled="true" label="Auras">
+			<Gem nameSpec="Herald of Ice" level="20" quality="0" enabled="true"/>
+		</Skill>
+		<Skill enabled="false" label="Disabled">
+			<Gem nameSpec="Should Not Appear" level="1" quality="0" enabled="true"/>
+		</Skill>
+	</Skills>
+	<Items activeItemSet="1">
+		<Item id="1">Rarity: RARE
+Doom Circle
+Sapphire Ring
+--------
+Item Level: 80
+--------
++25% to Cold Resistance
++40 to maximum Life
+--------
+Corrupted
+</Item>
+		<Item id="2">Rarity: UNIQUE
+Andvarius
+Gold Ring
+--------
+Item Level: 75
+--------
++10 to Dexterity
+</Item>
+	</Items>
+</PathOfBuilding>

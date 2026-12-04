@@ -1,0 +1,80 @@
+[
+  {
+    "Name": "Waystones — Mapping",
+    "Category": "Waystones",
+    "Regex1": "\"1[56]\\)\" \"!corr\"",
+    "Regex2": "\"1[56]\\)\" \"!hains$|h el|less r|s of ig|f chi|s of sh\" \"!corr\"",
+    "Regex3": "\"y: r\" \"1[56]\\)\" \"delir\"",
+    "Regex4": "\"1[456]\\)\" \"le: [1-6]\" \"!corr\"",
+    "Regex5": "\"1[56]\\)\" \"corr\"",
+    "Regex6": "\"y: n\" \"1[56]\\)\" \"!corr\"",
+    "Regex7": "",
+    "Regex8": "",
+    "IsEnabled": true
+  },
+  {
+    "Name": "Waystones — Progression",
+    "Category": "Waystones",
+    "Regex1": "\"1[01234]\\)\" \"!corr\"",
+    "Regex2": "\"r [1-9]\\)\" \"!corr\"",
+    "Regex3": "\"!s of ig|f chi|s of sh\" \"!corr\"",
+    "Regex4": "\"!hains$|h el|ble$\"",
+    "Regex5": "\"!trates|ance$|a chaos$\"",
+    "Regex6": "",
+    "Regex7": "",
+    "Regex8": "",
+    "IsEnabled": true
+  },
+  {
+    "Name": "Tablets — Endgame Atlas",
+    "Category": "Tablets",
+    "Regex1": "\"(eac|tual)\" \"([5-9]|1[0-8]) us\"",
+    "Regex2": "\"rra\" \"ms f|ze i\"",
+    "Regex3": "\"liri\" \"um mo|slo|nco\"",
+    "Regex4": "\"byss\" \"l abyss$|wne\"",
+    "Regex5": "\"rity$|f rare m|d ma\"",
+    "Regex6": "\"s g|rity of items d|tity of i\"",
+    "Regex7": "",
+    "Regex8": "",
+    "IsEnabled": true
+  },
+  {
+    "Name": "Tablets — Ritual & Expedition",
+    "Category": "Tablets",
+    "Regex1": "\"tual\" \"allo|l fa|^rer\"",
+    "Regex2": "\"tual\" \"eap|rri|are$\"",
+    "Regex3": "\"y: r\" \"(tual|eac)\"",
+    "Regex4": "\"ok|tions|rke|re e\"",
+    "Regex5": "\"([8-9]|1[0-8]) us\"",
+    "Regex6": "",
+    "Regex7": "",
+    "Regex8": "",
+    "IsEnabled": true
+  },
+  {
+    "Name": "Relics — Sekhemas Survival",
+    "Category": "Relics",
+    "Regex1": "\"m honour$|o ho|o m\"",
+    "Regex2": "\"es d|^monsters d|ored\"",
+    "Regex3": "\"vo|sl|ts\"",
+    "Regex4": "\"m honour$\" \"o ho\"",
+    "Regex5": "",
+    "Regex6": "",
+    "Regex7": "",
+    "Regex8": "",
+    "IsEnabled": true
+  },
+  {
+    "Name": "Relics — Sekhemas Utility",
+    "Category": "Relics",
+    "Regex1": "\"ed mo|od\"",
+    "Regex2": "\"ms|m i\"",
+    "Regex3": "\"ial$|pr|ete|^f|p d\"",
+    "Regex4": "\"eac|cs d|f k\"",
+    "Regex5": "",
+    "Regex6": "",
+    "Regex7": "",
+    "Regex8": "",
+    "IsEnabled": true
+  }
+]

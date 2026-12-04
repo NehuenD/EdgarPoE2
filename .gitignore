@@ -1,0 +1,20 @@
+# Build outputs and local toolchains
+/app/target/
+/app/.dev/
+/dist/
+/.tmpbuild/
+/.tmp/
+/.deps/
+
+# Debug screenshots, dumps, logs, and local scratch/notes
+/app-*.png
+/spike-controls.png
+/*.log
+/tree*.json
+/screens/
+/audit/
+/analysis/
+/design/
+/fixtures/
+/SPEC.md
+/app/README.md

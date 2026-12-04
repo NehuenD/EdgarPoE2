@@ -1,0 +1,722 @@
+{
+  "version": "1.1",
+  "game": "Path of Exile 2",
+  "source": "Condensed from PoE2 Campaign Story Overview (Acts 1-4 + Interludes); per-zone beats track story progression without repeating.",
+  "acts": [
+    {
+      "actNumber": 1,
+      "chapter": "Ogham County",
+      "now": "Count Geonor stole the Seed of Corruption from the Hooded One and loosed the Beast on Ogham.",
+      "thread": "Reach Ogham Manor: recover the Seed, and end the Iron Count."
+    },
+    {
+      "actNumber": 2,
+      "chapter": "The Vastiri Desert",
+      "now": "Oriana fled to the Vastiri with the Seed; you travel with Sekhema Asala's Ardura caravan against the Faridun.",
+      "thread": "Cross the Seven Waters with the Ardura and take the Seed from Jamanra."
+    },
+    {
+      "actNumber": 3,
+      "chapter": "Utzaal & Aggorat",
+      "now": "With explorer Alva Valai, you follow Corruption's roots through Vaal ruins toward ancient Aggorat.",
+      "thread": "Reach Aggorat and confront Doryani, Atziri's Royal Thaumaturge."
+    },
+    {
+      "actNumber": 4,
+      "chapter": "Ngamakanui",
+      "now": "From the expanded port of Kingsmarch, Kalguuran captains ferry you to any island you choose in search of the Seed.",
+      "thread": "Sail the Ngamakanui isles for the Seed and the trail of corruption."
+    },
+    {
+      "actNumber": 5,
+      "chapter": "Interlude: Ogham",
+      "now": "Returning to Ogham shows how corruption still festers: an impenetrable darkness now encases Holten.",
+      "thread": "Aid Renly and break the corruption sealing Holten."
+    },
+    {
+      "actNumber": 6,
+      "chapter": "Interlude: Vastiri",
+      "now": "Back in the Vastiri, Sekhema Asala calls on you for a sacred duty beside the Sel Khari guardians.",
+      "thread": "Aid Asala's sacred duty and protect the Sacred Water."
+    },
+    {
+      "actNumber": 7,
+      "chapter": "Interlude: Mount Kriar",
+      "now": "Doryani believes sealed Vaal descendants sleep in Mount Kriar, holding a contingency key to defeat the Beast.",
+      "thread": "Help Doryani find the sealed Vaal and save his people's legacy."
+    }
+  ],
+  "zones": [
+    {
+      "act": 1,
+      "name": "The Riverbank",
+      "place": "A corpse-strewn shore below Ogham, where Geonor's executioners left you for dead.",
+      "now": "Sentenced to death by Geonor, the Iron Count, you survived the gallows and must fight past the beast blocking town.",
+      "thread": "Break into Clearfell Encampment on the road toward Ogham Manor."
+    },
+    {
+      "act": 1,
+      "name": "Clearfell Encampment",
+      "place": "A refugee camp of firelight and fear, the last safe ground in Ogham County.",
+      "now": "You join the mysterious Hooded One, who reveals Geonor stole the Seed of Corruption from him and unleashed the Beast.",
+      "thread": "Aid Clearfell's survivors and track the Seed through Ogham."
+    },
+    {
+      "act": 1,
+      "name": "Clearfell",
+      "place": "A blighted hamlet in Phaaryl where the Beast's rot has already taken root.",
+      "now": "Every road outside the camp is overrun; solving Clearfell's local horrors clears your first path into the county.",
+      "thread": "Purge the monsters around Clearfell and push toward The Grelwood."
+    },
+    {
+      "act": 1,
+      "name": "Mud Burrow",
+      "place": "A flooded burrow beneath Clearfell, dug out by beasts corrupted into savagery.",
+      "now": "The Beast acts like a malignant tumor, twisting burrowing wildlife under Clearfell into a threat to the refugees.",
+      "thread": "Cull the corrupted nest below Clearfell before moving on."
+    },
+    {
+      "act": 1,
+      "name": "The Grelwood",
+      "place": "The old forest of Ogham, where Geonor took his trusted men on that fateful night.",
+      "now": "Count Geonor unleashed the Beast's horror from these woods; survivors say he was once decent before meeting Oriana.",
+      "thread": "Find the old shrines in the Grelwood and open the way forward."
+    },
+    {
+      "act": 1,
+      "name": "The Grim Tangle",
+      "place": "A strangling thicket where the Grelwood's roots close over the dead.",
+      "now": "Runic barriers seal the deep forest as corruption chokes the trees and draws dead men out of the soil.",
+      "thread": "Cut through the tangle to reach The Red Vale and Cemetery."
+    },
+    {
+      "act": 1,
+      "name": "The Red Vale",
+      "place": "A battleground of Phaaryl still held by undead victims of an ancient war.",
+      "now": "Across Phaaryl's old battlefield, centuries-dead soldiers walk again under the Beast's spreading influence.",
+      "thread": "Break the Red Vale's obelisks to calm the restless war dead."
+    },
+    {
+      "act": 1,
+      "name": "Cemetery of the Eternals",
+      "place": "The burial ground of Ogham's noble houses, its gates locked against grief.",
+      "now": "Stories of Geonor's brutal edicts come from victims' graves here, where Ogham's fallen stir beneath the monuments.",
+      "thread": "Unlock the tombs and settle Count Lachlann's grief."
+    },
+    {
+      "act": 1,
+      "name": "Tomb of the Consort",
+      "place": "A cold sepulcher built for a Praetor's consort, haunted by restless spirits.",
+      "now": "Not even noble sepulchers escaped corruption; the Eternal Empire's buried wardens rise against every intruder.",
+      "thread": "Claim the Consort's key piece and return to the Cemetery."
+    },
+    {
+      "act": 1,
+      "name": "Mausoleum of the Praetor",
+      "place": "The Praetor's crypt, its stone guardians still obeying an empire long dead.",
+      "now": "Old Imperial magic lingers beneath Ogham's soil, stirred awake by the Seed of Corruption nearby.",
+      "thread": "Claim the Praetor's key piece to open Lachlann's tomb."
+    },
+    {
+      "act": 1,
+      "name": "Hunting Grounds",
+      "place": "Geonor's private hunting preserve, stalked by hounds and twisted beasts.",
+      "now": "Hints of Geonor's wolf transformation echo tales of Rigwald, the Wolven King, an ancient Ezomyte hero.",
+      "thread": "Cross the Hunting Grounds toward Freythorn and Ogham's farmlands."
+    },
+    {
+      "act": 1,
+      "name": "Freythorn",
+      "place": "A mist-wrapped grove where strange totems rise among the trees.",
+      "now": "A mysterious cult worships the King in the Mists here—proof Ogham's darkness reaches far beyond Geonor.",
+      "thread": "Disrupt the Freythorn rituals and survive the Mist King's shrine."
+    },
+    {
+      "act": 1,
+      "name": "Ogham Farmlands",
+      "place": "Terraced fields outside the manor, abandoned by tenants fleeing Geonor's edicts.",
+      "now": "Survivors tell how meeting Countess Oriana bent Geonor's mind toward cruelty, turning Ogham's breadbasket to rot.",
+      "thread": "Push across the farmlands to the gates of Ogham Village."
+    },
+    {
+      "act": 1,
+      "name": "Ogham Village",
+      "place": "The ruined town below the manor walls, choked with gallows and ash.",
+      "now": "Now you stand at Ogham's ruined heart; the Count's own executioner guards the climb toward your revenge.",
+      "thread": "Break through the Executioner's square onto The Manor Ramparts."
+    },
+    {
+      "act": 1,
+      "name": "The Manor Ramparts",
+      "place": "The outer battlements of Ogham Manor, swept by howling rain and corruption.",
+      "now": "Only the outer wall stands between you and Geonor's hall, where the Iron Count hoards the Seed of Corruption.",
+      "thread": "Storm the ramparts and enter Ogham Manor itself."
+    },
+    {
+      "act": 1,
+      "name": "Ogham Manor",
+      "place": "Count Geonor's seat, sunk in corruption from its rafters to its lowest floor.",
+      "now": "Deep below, Geonor transforms into a Beast-infused wolf—while Countess Oriana slips away toward the Vastiri Plains with the Seed.",
+      "thread": "End Geonor inside the Manor and pursue Oriana to the Vastiri."
+    },
+
+    {
+      "act": 2,
+      "name": "Vastiri Outskirts",
+      "place": "The harsh edge of the Vastiri Desert, where wind-scoured rock meets shifting sand.",
+      "now": "After Act 1, Oriana's trail leads into the Vastiri—and only the Maraketh Ardura know how to cross these wastes.",
+      "thread": "Meet the Maraketh and join the Ardura Caravan."
+    },
+    {
+      "act": 2,
+      "name": "The Ardura Caravan",
+      "place": "A moving desert fortress of beasts and banners, your base across the Vastiri.",
+      "now": "Allied with Sekhema Asala and the Ardura, you chart the land of Seven Waters to stop the corruption-wielding Faridun.",
+      "thread": "Aid Sekhema Asala and uncover Jamanra's Faridun offensive."
+    },
+    {
+      "act": 2,
+      "name": "Mawdun Quarry",
+      "place": "A sun-baked excavation worked by slaves under Faridun whips.",
+      "now": "The Faridun use forced labor to dig ancient relics out of the desert crust, feeding their war against the Ardura.",
+      "thread": "Fight into Mawdun's quarry pits to reach the mines below."
+    },
+    {
+      "act": 2,
+      "name": "Mawdun Mine",
+      "place": "Torchlit tunnels beneath Mawdun Quarry, brimming with Faridun war engines.",
+      "now": "Though the desert looks barren above, its caves teem with Faridun sappers forging weapons charged by corruption.",
+      "thread": "Defeat Rudja and rescue Risu to learn the Faridun plan."
+    },
+    {
+      "act": 2,
+      "name": "The Halani Gates",
+      "place": "A monumental stone gateway carved into the desert cliffs, held by Maraketh law.",
+      "now": "Jamanra's Faridun ambush the Maraketh pass; breaking their siege opens the deeper Seven Waters to the Ardura.",
+      "thread": "Clear the Halani pass with Asala and drive Jamanra back."
+    },
+    {
+      "act": 2,
+      "name": "Traitor's Passage",
+      "place": "A wind-carved canyon holding the prison of an ancient djinn.",
+      "now": "Here waits Balbala, a djinn branded a traitor, who offers passage to the Trial of the Sekhemas hoping for redemption.",
+      "thread": "Prove yourself to Balbala and open the pass behind the gates."
+    },
+    {
+      "act": 2,
+      "name": "Keth",
+      "place": "The ruined city of Keth, its flooded terraces haunted beneath the desert sun.",
+      "now": "Keth hides older Maraketh mysteries than the war itself—forgotten shrines dedicated to the desert's goddess of water.",
+      "thread": "Search Keth's outer quarters for relics of the Water Goddess."
+    },
+    {
+      "act": 2,
+      "name": "The Lost City",
+      "place": "A buried quarter beneath Keth, still paved and patrolled by ancient dead.",
+      "now": "Far below the sand, Keth's subterranean vaults preserve the wealth and curses of a Maraketh age long gone.",
+      "thread": "Descend through the Lost City toward Keth's buried shrines."
+    },
+    {
+      "act": 2,
+      "name": "Buried Shrines",
+      "place": "Waterlogged temples sunken under Keth, echoing with forgotten prayers.",
+      "now": "These shrines trace how the Maraketh once revered water as divine—until tragedy broke their goddess's heart.",
+      "thread": "Cross the sunken shrines into the Heart of Keth."
+    },
+    {
+      "act": 2,
+      "name": "Heart of Keth",
+      "place": "The flooded inner sanctum where the enshrined Water Goddess rests.",
+      "now": "Deep in Keth's core waits the enshrined goddess of water beside Azarian, the abandoned son left in bitter ruin.",
+      "thread": "Claim the Essence of Water and return to the Ardura."
+    },
+    {
+      "act": 2,
+      "name": "Mastodon Badlands",
+      "place": "A bleached expanse littered with colossal bones older than any desert tribe.",
+      "now": "These badlands preserve remnants of the giants who once walked Wraeclast before the Maraketh ever rode the sands.",
+      "thread": "Cross the bone-strewn plain toward The Bone Pits."
+    },
+    {
+      "act": 2,
+      "name": "The Bone Pits",
+      "place": "Cavernous dig sites carved directly through fossilized titan ribs.",
+      "now": "Subterranean beasts nest among the titan fossils, drawing strength from deep desert fissures touched by corruption.",
+      "thread": "Descend beneath the titan ribs into Blackrib Pit."
+    },
+    {
+      "act": 2,
+      "name": "Blackrib Pit",
+      "place": "A dark pit under the Bone Pits where giant tusks lie preserved in shadow.",
+      "now": "Recovering the ancient giant relics here reveals how immense—and how long vanished—Wraeclast's first titans were.",
+      "thread": "Take the Mastodon Tusks and return to Sekhema Asala."
+    },
+    {
+      "act": 2,
+      "name": "Valley of the Titans",
+      "place": "A canyon dominated by monumental skeletons and stone titan shrines.",
+      "now": "In the Valley of Titans, Maraketh lore recalls the vanished race of giants whose statues still guard the grotto.",
+      "thread": "Unlock the ancient seals to enter The Titan Grotto."
+    },
+    {
+      "act": 2,
+      "name": "The Titan Grotto",
+      "place": "A cavernous shrine hollowed beneath a colossal stone sentinel.",
+      "now": "Inside the titan shrine sleeps a stone guardian guarding the Flame Ruby needed to shatter the desert storm.",
+      "thread": "Fell Zalmarath and claim The Flame Ruby for the Caravan Horn."
+    },
+    {
+      "act": 2,
+      "name": "Deshar",
+      "place": "A wind-blasted mountain town clinging to the cliffs above the Vastiri.",
+      "now": "With the desert storm parted, the Ardura push into Deshar—the final high ground before Jamanra's Dreadnaught.",
+      "thread": "Climb through Deshar toward the Path of Mourning."
+    },
+    {
+      "act": 2,
+      "name": "Path of Mourning",
+      "place": "A high cliffside pilgrims' road lined with Maraketh memorials.",
+      "now": "Once a solemn path of Maraketh remembrance, the crags now swarm with Faridun zealots defending their king's ascent.",
+      "thread": "Climb the Path of Mourning to reach the Spires of Deshar."
+    },
+    {
+      "act": 2,
+      "name": "Spires of Deshar",
+      "place": "Soaring desert towers split by lightning, overlooking the Faridun warcamp.",
+      "now": "From the soaring spires of Deshar, Jamanra's Dreadnaught finally lies within striking reach across the sands.",
+      "thread": "Cross the Spires of Deshar and prepare to board the Dreadnaught."
+    },
+    {
+      "act": 2,
+      "name": "The Dreadnought",
+      "place": "A grinding fortress on wheels built by the Faridun to crush the Maraketh.",
+      "now": "Jamanra wields corruption aboard this rolling colossus; tearing through his decks brings the Seed within reach.",
+      "thread": "Fight to the Vanguard deck and reclaim the Seed from Jamanra."
+    },
+    {
+      "act": 2,
+      "name": "Dreadnought Vanguard",
+      "place": "The armoured prow of Jamanra's war-engine, braced for a final stand.",
+      "now": "Victory over Jamanra reclaims the Seed of Corruption—and afterwards the Hooded One finally reveals who he truly is.",
+      "thread": "Slay Jamanra, recover the Seed, and question the Hooded One."
+    },
+
+    {
+      "act": 3,
+      "name": "Sandswept Marsh",
+      "place": "A drowned frontier where the Vastiri sands rot into the Utzaal Jungle.",
+      "now": "After Act 2, the trail leads into Vaal territory—where ancient ruins preserve a civilization obsessed with Corruption.",
+      "thread": "Reach The Ziggurat Encampment and meet Alva Valai."
+    },
+    {
+      "act": 3,
+      "name": "Ziggurat Encampment",
+      "place": "An expedition camp perched below a looming Vaal pyramid in the jungle.",
+      "now": "You team up with Alva Valai, an explorer of Vaal descent, to track Atziri's lost capital of Aggorat.",
+      "thread": "Follow Alva into the Utzaal Jungle to uncover Aggorat."
+    },
+    {
+      "act": 3,
+      "name": "Jungle Ruins",
+      "place": "Moss-choked Vaal masonry swallowed whole by the Utzaal canopy.",
+      "now": "The outer ruins of Atziri's empire swarm with lingering undead Vaal and half-buried bloodstone mechanisms.",
+      "thread": "Explore the Jungle Ruins and open routes deeper into the canopy."
+    },
+    {
+      "act": 3,
+      "name": "Venom Crypts",
+      "place": "Sunken stone vaults below the ruins, slick with Vaal alchemical venom.",
+      "now": "Vaal scholars brewed venomous safeguards below Aggorat's outskirts that still strike millennia after the Cataclysm.",
+      "thread": "Recover the Venom Vial and return to the Jungle Ruins."
+    },
+    {
+      "act": 3,
+      "name": "Infested Barrens",
+      "place": "A stripped scar in the jungle where burrowing horrors hollowed the earth.",
+      "now": "Centuries of wild Corruption warped even the jungle floor around the approaches to the Vaal canal works.",
+      "thread": "Unlock the ancient waterways and push toward the bog and ruins."
+    },
+    {
+      "act": 3,
+      "name": "Azak Bog",
+      "place": "A black mire where the Vaal cast enemies to fester beneath the reeds.",
+      "now": "Witchcraft and forgotten Vaal curses linger across the mire, far from Alva's main path through the ziggurat.",
+      "thread": "Overcome Ignagduk's ritual bog before returning to the Barrens."
+    },
+    {
+      "act": 3,
+      "name": "Chimeral Wetlands",
+      "place": "Sunken marshes echoing with screams of Vaal-bred chimeras.",
+      "now": "Here the Vaal tested hybrid monstrosities and guarded the outer gates leading to their machinist workshops.",
+      "thread": "Enter Jiquani's Machinarium and open the Temple of Chaos."
+    },
+    {
+      "act": 3,
+      "name": "Jiquani's Machinarium",
+      "place": "The stone workshop of Vaal artificer Jiquani, humming with soul cores.",
+      "now": "Constructs built by Doryani's rival artisans still guard soul-powered locks designed to outlast empires.",
+      "thread": "Power Jiquani's Soul Cores and descend into his Sanctum."
+    },
+    {
+      "act": 3,
+      "name": "Temple of Chaos",
+      "place": "A brutal Vaal arena built to test the faithful against chaos and blood.",
+      "now": "Even in ruin, the Vaal's trial temples continue judging challengers on behalf of an empire long turned to dust.",
+      "thread": "Tag the Temple of Chaos and return to Jiquani's works."
+    },
+    {
+      "act": 3,
+      "name": "Jiquani's Sanctum",
+      "place": "The sealed inner chamber where Jiquani stored his largest Soul Core.",
+      "now": "A massive Vaal Soul Core sleeps inside this chamber—the power source needed to drain the flooded Drowned City.",
+      "thread": "Take the Large Soul Core and reactivate Matlan Waterways."
+    },
+    {
+      "act": 3,
+      "name": "Matlan Waterways",
+      "place": "A monumental network of sluices flooding the approach to Aggorat's heart.",
+      "now": "With Jiquani's core in hand, draining these Vaal canals finally exposes the sunken lower city.",
+      "thread": "Pull the canal levers to drain the way into The Drowned City."
+    },
+    {
+      "act": 3,
+      "name": "Drowned City",
+      "place": "Sunken avenues of the old capital, patrolled by deteriorating constructs.",
+      "now": "These flooded blocks are all that remains of Aggorat in the present—crumbling stone, undead Vaal, and silent wards.",
+      "thread": "Traverse the Drowned City toward the Apex and Temple of Kopec."
+    },
+    {
+      "act": 3,
+      "name": "Molten Vault",
+      "place": "A flooded Vaal foundry where gold and magma still pour beneath the city.",
+      "now": "Even Aggorat's buried treasury keeps forging molten offerings under ancient mechanisms left untouched for ages.",
+      "thread": "Fell the Forgemaster if desired, then return to Drowned City."
+    },
+    {
+      "act": 3,
+      "name": "Apex of Filth",
+      "place": "A corrupted refuse district clinging above the sunken Vaal quarter.",
+      "now": "Pools of stagnant rot choke the upper slums where centuries of corruption settled around the fallen temple walls.",
+      "thread": "Reclaim the Temple Idol and unlock the Temple of Kopec."
+    },
+    {
+      "act": 3,
+      "name": "Temple of Kopec",
+      "place": "A towering sun-pyramid crowned by an ancient Vaal temporal gateway.",
+      "now": "After ascending the temple, Alva unlocks a portal back in time—letting you step into Aggorat before its ruin.",
+      "thread": "Step through the pyramid gateway into ancient Utzaal."
+    },
+    {
+      "act": 3,
+      "name": "Utzaal",
+      "place": "The bustling outskirts of ancient Utzaal, alive centuries before the Cataclysm.",
+      "now": "You have crossed back in time: Aggorat stands vibrant and intact at the height of Queen Atziri's Vaal empire.",
+      "thread": "Push through Atziri's living legions into the heart of Aggorat."
+    },
+    {
+      "act": 3,
+      "name": "Aggorat",
+      "place": "The crown jewel of Atziri's empire at the height of its terrible splendour.",
+      "now": "Here in living Aggorat, Vaal thaumaturgy thrives in blood and gold while Atziri's doom draws steadily closer.",
+      "thread": "Cross the living city to Doryani's Black Chambers."
+    },
+    {
+      "act": 3,
+      "name": "Black Chambers",
+      "place": "Doryani's Machinarium at the pyramid's Apex, blazing with Vaal experiment.",
+      "now": "At the pyramid's Apex awaits Doryani, Queen Atziri's Royal Thaumaturge, holding secrets of Corruption and the Beast.",
+      "thread": "Confront Doryani in his Machinarium to uncover what the Vaal knew."
+    },
+
+    {
+      "act": 4,
+      "name": "Kingsmarch",
+      "place": "The expanded Kalguuran port city, humming with trade twenty years after its founding.",
+      "now": "Kingsmarch serves as your hub across Ngamakanui, where Kalguuran captains ferry you to islands in any order.",
+      "thread": "Choose your next island across Ngamakanui and track the Seed."
+    },
+    {
+      "act": 4,
+      "name": "Kedge Bay",
+      "place": "A wreck-strewn cove where Kalguuran ships first make landfall in the isles.",
+      "now": "Each island of Ngamakanui has its own biome and self-contained story, beginning among the shipwrecks of Kedge Bay.",
+      "thread": "Search the wrecks around Kedge Bay and reach Journey's End."
+    },
+    {
+      "act": 4,
+      "name": "Journey's End",
+      "place": "A misty anchorage beyond Kedge Bay, haunted by broken expeditions.",
+      "now": "Tujen's search for Karui relics turns dark as creeping mist and old shipwrecks conceal traces of corruption.",
+      "thread": "Uncover what Tujen and Freya sought, then sail onward."
+    },
+    {
+      "act": 4,
+      "name": "Whakapanu Island",
+      "place": "A lush coastal isle of steep green cliffs, reefs, and old Karui claims.",
+      "now": "Far from Kingsmarch, Whakapanu hides its own isolated struggle beneath the island cliffs and sea-carved caverns.",
+      "thread": "Explore Whakapanu's coast and descend into Singing Caverns."
+    },
+    {
+      "act": 4,
+      "name": "Singing Caverns",
+      "place": "Tidal caves beneath Whakapanu whose rushing winds echo like voices.",
+      "now": "Something lures sailors and Karui alike into the singing stone, twisting island legend into bloodied reality.",
+      "thread": "Silence Diamora in the caverns and return to the ship."
+    },
+    {
+      "act": 4,
+      "name": "Abandoned Prison",
+      "place": "An isolated stone fortress on the Karui waters, rotting yet still locked.",
+      "now": "Built for prisoners too dangerous for mainland tribes, the island keep now hides undead wardens and trapped fury.",
+      "thread": "Unlock the chapel wing and reach Solitary Confinement."
+    },
+    {
+      "act": 4,
+      "name": "Solitary Confinement",
+      "place": "The flooded deepest cells below the prison, sealed against whatever survived inside.",
+      "now": "Whatever the Karui locked beneath the tides still stirs in the dark, warped further by passing corruption.",
+      "thread": "Confront The Prisoner in the depths and sail back to Kingsmarch."
+    },
+    {
+      "act": 4,
+      "name": "Isle of Kin",
+      "place": "A wild volcanic isle taken over by goblins taming local beasts.",
+      "now": "Expect a bloody welcome: the goblins here tame the island's wildlife and worship a local giant inside the volcano.",
+      "thread": "Fight past the goblin warrens into the Volcanic Warrens."
+    },
+    {
+      "act": 4,
+      "name": "Volcanic Warrens",
+      "place": "Scorching magma tunnels carved beneath Isle of Kin's crater.",
+      "now": "Deep under the goblins' sacred mountain waits the giant they worship—and a vital piece of the island puzzle.",
+      "thread": "Bring down Krutog in the crater and return to Makoru's ship."
+    },
+    {
+      "act": 4,
+      "name": "Shrike Island",
+      "place": "A windswept crag of nesting carrion birds watching the Karui straits.",
+      "now": "Each shore in Ngamakanui guards another shard of the archipelago's story along your wider search for the Seed.",
+      "thread": "Clear Shrike Island's ridge before sailing toward Hinekora's domain."
+    },
+    {
+      "act": 4,
+      "name": "Eye of Hinekora",
+      "place": "A sacred Karui sanctuary of swirling mist where prophecy meets the sea.",
+      "now": "Not every isle is ruled by beasts; here Karui ancestors weigh your deeds before opening the Halls of the Dead.",
+      "thread": "Pass Hinekora's trials and enter the Halls of the Dead."
+    },
+    {
+      "act": 4,
+      "name": "Halls of the Dead",
+      "place": "Quiet stone vaults where Karui ancestors watch over fallen warriors.",
+      "now": "To prove worthy of the ancestors' blessing, even living exiles must answer the ancient Karui trials.",
+      "thread": "Complete the ancestor tests and face Yama The White."
+    },
+    {
+      "act": 4,
+      "name": "Trial of the Ancestors",
+      "place": "A ceremonial Karui arena set apart for ancestral judgment.",
+      "now": "Receiving the Tattoo of Hinekora binds your strength to the Karui dead before sailing to the final islands.",
+      "thread": "Claim Hinekora's blessing and set sail for Arastas."
+    },
+    {
+      "act": 4,
+      "name": "Arastas (hostile)",
+      "place": "A fortified coastal settlement on Ngamakanui, braced behind forcefields and bells.",
+      "now": "A fanatical order occupies Arastas in pursuit of the very pieces and corruption you are chasing.",
+      "thread": "Break the forcefield, defeat Torvian, and enter The Excavation."
+    },
+    {
+      "act": 4,
+      "name": "The Excavation",
+      "place": "A torn coastal dig delving into secrets buried beneath Ngamakanui.",
+      "now": "Beneath Arastas, miners cut straight into buried relics tied directly to the Seed's destructive trail.",
+      "thread": "Stop the Excavation's leaders and return to Kingsmarch."
+    },
+    {
+      "act": 4,
+      "name": "Ngakanu (hostile)",
+      "place": "The great Karui stronghold of Ngamakanui, erupting into blood-fever.",
+      "now": "At Ngakanu's gates, the islands' separate threads converge as corruption overtakes the tribe's heart.",
+      "thread": "Fight through Ngakanu into the Heart of the Tribe."
+    },
+    {
+      "act": 4,
+      "name": "Heart of the Tribe",
+      "place": "The sacred inner caldera of Ngakanu, echoing with corrupted war drums.",
+      "now": "At the climax of Ngamakanui's crisis, stopping the corrupted chieftain closes the archipelago's trail.",
+      "thread": "End the threat in Heart of the Tribe and return to Kingsmarch."
+    },
+    {
+      "act": 4,
+      "name": "Shoreline Hideout",
+      "place": "A quiet cove near Kingsmarch waiting to be cleared for exiles' shelter.",
+      "now": "Kalguuran navigator Ange points you to a coastal cove where an exile can claim a quiet foothold away from the war.",
+      "thread": "Clear Shoreline Hideout and report back to Ange in Kingsmarch."
+    },
+
+    {
+      "act": 5,
+      "name": "The Refuge",
+      "place": "A fortified Ogham camp holding out under encroaching shadow.",
+      "now": "In this Interlude side story, you return to Ogham to aid Renly—finding the land scarred and choked by dark magic.",
+      "thread": "Help Renly push out from The Refuge toward Scorched Farmlands."
+    },
+    {
+      "act": 5,
+      "name": "Scorched Farmlands",
+      "place": "Ogham's grain fields, blackened under an eerie, sunless horizon.",
+      "now": "Your earlier triumph over Geonor did not cure the countryside; newfound corruption creeps outward from Holten.",
+      "thread": "Clear the burned fields and find the standing Stones of Serle."
+    },
+    {
+      "act": 5,
+      "name": "Stones of Serle",
+      "place": "An ancient ring of weathered monoliths humming beneath the gloom.",
+      "now": "Old Ezomyte wards flicker through the stones, offering Renly's allies one faint beacon through the shrouding dark.",
+      "thread": "Awaken the monoliths and cut into The Blackwood."
+    },
+    {
+      "act": 5,
+      "name": "The Blackwood",
+      "place": "A lightless forest outside Holten where no torch cuts the dark.",
+      "now": "The impenetrable shadow encasing Holten turns these familiar woods into a blind labyrinth of stalking beasts.",
+      "thread": "Find the road through The Blackwood into cursed Holten."
+    },
+    {
+      "act": 5,
+      "name": "Holten",
+      "place": "An Ogham town swallowed whole by a wall of unnatural darkness.",
+      "now": "Now inside cursed Holten, freeing the town means rooting out the source lingering in both keep and estate above.",
+      "thread": "Unlock Holten's gates and clear Wolvenhold and the Estate."
+    },
+    {
+      "act": 5,
+      "name": "Wolvenhold",
+      "place": "An ancient stone hold echoing the Ezomyte wolf-lords' grim legacy.",
+      "now": "Even old fortresses linked to Ogham's past are stirring beneath the darkness gripping Holten.",
+      "thread": "Defeat Oswin in Wolvenhold, then confront Holten Estate."
+    },
+    {
+      "act": 5,
+      "name": "Holten Estate",
+      "place": "The manor overlooking Holten, where the choking darkness pools.",
+      "now": "At the Estate's heart, striking down the curse's source lifts the darkness off Holten for Renly's people.",
+      "thread": "Break the Curse of Holten and return to Renly in The Refuge."
+    },
+
+    {
+      "act": 6,
+      "name": "The Khari Bazaar",
+      "place": "A bustling Vastiri market camp on the edge of Sel Khari territory.",
+      "now": "In this Interlude return to the Vastiri, Sekhema Asala seeks your aid on a sacred duty among the Sel Khari.",
+      "thread": "Meet Asala and Zarka in the Bazaar and enter The Khari Crossing."
+    },
+    {
+      "act": 6,
+      "name": "The Khari Crossing",
+      "place": "Shifting dune passes watched closely by the guardians of Sacred Water.",
+      "now": "Following Asala's Stolen Barya quest, the crossing reveals how your war with Jamanra reshaped the desert tribes.",
+      "thread": "Unlock the Wayfinder seals and reach Sel Khari Sanctuary."
+    },
+    {
+      "act": 6,
+      "name": "Sel Khari Sanctuary",
+      "place": "A hidden desert oasis kept sacred by the Sel Khari guardians.",
+      "now": "Even inside the Sanctuary of Sacred Water, raiders and desert horrors threaten the duty Asala swore to uphold.",
+      "thread": "Aid the Sel Khari in their sanctuary and unlock The Galai Gates."
+    },
+    {
+      "act": 6,
+      "name": "The Galai Gates",
+      "place": "Sun-scorched canyon gates guarding the oasis approach to Qimah.",
+      "now": "Clearing the canyon threshold opens the final stretch of Asala's sacred pilgrimage toward ancient Qimah.",
+      "thread": "Break through The Galai Gates toward Qimah's Seven Pillars."
+    },
+    {
+      "act": 6,
+      "name": "Qimah",
+      "place": "A quiet sandstone enclave built around seven towering relic pillars.",
+      "now": "Ancient Maraketh rites still echo through Qimah, pointing straight down to the troubled waters beneath the city.",
+      "thread": "Summon Jado in Qimah and descend into Qimah Reservoir."
+    },
+    {
+      "act": 6,
+      "name": "Qimah Reservoir",
+      "place": "Deep vaulted cisterns holding the Sacred Water below Qimah.",
+      "now": "Reclaiming the stolen barya beneath Qimah secures the Sacred Water and completes Asala's sacred duty in the Vastiri.",
+      "thread": "End Azmadi's seizure of the Reservoir and return to The Khari Bazaar."
+    },
+
+    {
+      "act": 7,
+      "name": "The Glade",
+      "place": "A sheltered mountain camp at the timberline of Mount Kriar.",
+      "now": "In this final Interlude, Doryani seeks sealed Vaal descendants in the peaks who may hold the key to defeating the Beast.",
+      "thread": "Assist Doryani's Contingency and climb into Ashen Forest."
+    },
+    {
+      "act": 7,
+      "name": "Ashen Forest",
+      "place": "A grey frost-and-cinder forest climbing the skirts of Mount Kriar.",
+      "now": "High above the jungle, Doryani hopes these snowbound slopes still hide remnants of his people saved from the Cataclysm.",
+      "thread": "Cross the Ashen Forest to reach Kriar Village."
+    },
+    {
+      "act": 7,
+      "name": "Kriar Village",
+      "place": "A wind-whipped mountain settlement clinging to Mount Kriar's ridges.",
+      "now": "No peaceful sleepers greet you—isolated spirits and mountain tribes defend the pass toward the Vaal vaults above.",
+      "thread": "Clear Kriar Village and climb into Glacial Tarn."
+    },
+    {
+      "act": 7,
+      "name": "Glacial Tarn",
+      "place": "A frozen alpine basin gleaming beside sheer ice walls.",
+      "now": "Beyond the frozen tarn lie the deep caverns where Vaal contingencies were carved beneath centuries of snow.",
+      "thread": "Cross Glacial Tarn into Howling Caves and the upper peaks."
+    },
+    {
+      "act": 7,
+      "name": "Howling Caves",
+      "place": "Ice-sheathed caverns screaming with alpine gales deep inside Kriar.",
+      "now": "Ancient beasts shelter in the glacial tunnels guarding the ridge climb toward Elder Madox and the high vaults.",
+      "thread": "Fell the Yeti in Howling Caves and ascend to Kriar Peaks."
+    },
+    {
+      "act": 7,
+      "name": "Kriar Peaks",
+      "place": "The thin, windswept summit ridges above the clouds of Mount Kriar.",
+      "now": "Near the summit, clues from old mountain watchers confirm Doryani's hidden Vaal vault lies just beyond the ravine.",
+      "thread": "Cross Kriar Peaks into Etched Ravine toward The Cuachic Vault."
+    },
+    {
+      "act": 7,
+      "name": "Etched Ravine",
+      "place": "A narrow chasm carved with Vaal glyphs older than any human road.",
+      "now": "Every glyph etched along the rock marks Doryani's contingency—seals built to outlast the Cataclysm itself.",
+      "thread": "Pass through Etched Ravine and enter The Cuachic Vault."
+    },
+    {
+      "act": 7,
+      "name": "The Cuachic Vault",
+      "place": "A frost-locked Vaal sanctuary deep inside Mount Kriar.",
+      "now": "Inside the Cuachic Vault, Doryani confronts the fate of his sealed people and learns what still stands against the Beast.",
+      "thread": "End the Vault's blood wardens and bring Doryani his answer."
+    },
+    {
+      "act": 7,
+      "name": "Kingsmarch",
+      "place": "Kingsmarch's familiar piers, ready to send you back across Wraeclast.",
+      "now": "With all three Interlude journeys complete, your trail leads back to the Ziggurat where the Atlas awaits.",
+      "thread": "Check in at Kingsmarch and travel to The Ziggurat Refuge."
+    },
+    {
+      "act": 7,
+      "name": "The Ziggurat Refuge",
+      "place": "The Refuge atop the Ziggurat, standing at the threshold of the Atlas.",
+      "now": "Doryani and Alva open the Map Device—turning the search for Corruption outward into endless Atlas worlds.",
+      "thread": "Step into the Map Device and begin the Endgame Atlas."
+    }
+  ]
+}

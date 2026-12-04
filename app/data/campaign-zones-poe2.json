@@ -1,0 +1,464 @@
+{
+  "version": "1.0",
+  "game": "Path of Exile 2",
+  "zonesByAct": [
+    {
+      "actNumber": 1,
+      "actName": "Grelwood",
+      "zones": [
+        {
+          "id": "g1_1",
+          "name": "The Riverbank"
+        },
+        {
+          "id": "g1_town",
+          "name": "Clearfell Encampment"
+        },
+        {
+          "id": "g1_2",
+          "name": "Clearfell"
+        },
+        {
+          "id": "g1_3",
+          "name": "Mud Burrow"
+        },
+        {
+          "id": "g1_4",
+          "name": "The Grelwood"
+        },
+        {
+          "id": "g1_6",
+          "name": "The Grim Tangle"
+        },
+        {
+          "id": "g1_5",
+          "name": "The Red Vale"
+        },
+        {
+          "id": "g1_7",
+          "name": "Cemetery of the Eternals"
+        },
+        {
+          "id": "g1_9",
+          "name": "Tomb of the Consort"
+        },
+        {
+          "id": "g1_8",
+          "name": "Mausoleum of the Praetor"
+        },
+        {
+          "id": "g1_11",
+          "name": "Hunting Grounds"
+        },
+        {
+          "id": "g1_12",
+          "name": "Freythorn"
+        },
+        {
+          "id": "g1_13_1",
+          "name": "Ogham Farmlands"
+        },
+        {
+          "id": "g1_13_2",
+          "name": "Ogham Village"
+        },
+        {
+          "id": "g1_14",
+          "name": "The Manor Ramparts"
+        },
+        {
+          "id": "g1_15",
+          "name": "Ogham Manor"
+        }
+      ]
+    },
+    {
+      "actNumber": 2,
+      "actName": "The Vastiri Desert",
+      "zones": [
+        {
+          "id": "g2_1",
+          "name": "Vastiri Outskirts"
+        },
+        {
+          "id": "g2_town",
+          "name": "The Ardura Caravan"
+        },
+        {
+          "id": "g2_10_1",
+          "name": "Mawdun Quarry"
+        },
+        {
+          "id": "g2_10_2",
+          "name": "Mawdun Mine"
+        },
+        {
+          "id": "g2_3",
+          "name": "The Halani Gates"
+        },
+        {
+          "id": "g2_2",
+          "name": "Traitor's Passage"
+        },
+        {
+          "id": "g2_4_1",
+          "name": "Keth"
+        },
+        {
+          "id": "g2_5",
+          "name": "Keth"
+        },
+        {
+          "id": "g2_4_2",
+          "name": "The Lost City"
+        },
+        {
+          "id": "g2_4_3",
+          "name": "Buried Shrines"
+        },
+        {
+          "id": "g2_6",
+          "name": "Buried Shrines"
+        },
+        {
+          "id": "g2_4_3",
+          "name": "Heart of Keth"
+        },
+        {
+          "id": "g2_5_1",
+          "name": "Mastodon Badlands"
+        },
+        {
+          "id": "g2_5_2",
+          "name": "The Bone Pits"
+        },
+        {
+          "id": "g2_5_2",
+          "name": "Blackrib Pit"
+        },
+        {
+          "id": "g2_6",
+          "name": "Valley of the Titans"
+        },
+        {
+          "id": "g2_8",
+          "name": "Valley of the Titans"
+        },
+        {
+          "id": "g2_7",
+          "name": "The Titan Grotto"
+        },
+        {
+          "id": "g2_8",
+          "name": "Deshar"
+        },
+        {
+          "id": "g2_9",
+          "name": "Deshar"
+        },
+        {
+          "id": "g2_9_1",
+          "name": "Path of Mourning"
+        },
+        {
+          "id": "g2_9_2",
+          "name": "Spires of Deshar"
+        },
+        {
+          "id": "g2_12_1",
+          "name": "The Dreadnought"
+        },
+        {
+          "id": "g2_12_2",
+          "name": "Dreadnought Vanguard"
+        }
+      ]
+    },
+    {
+      "actNumber": 3,
+      "actName": "The Vaal Corrupted Lands",
+      "zones": [
+        {
+          "id": "g3_1",
+          "name": "Sandswept Marsh"
+        },
+        {
+          "id": "g3_town",
+          "name": "Ziggurat Encampment"
+        },
+        {
+          "id": "g3_3",
+          "name": "Jungle Ruins"
+        },
+        {
+          "id": "g3_4",
+          "name": "Venom Crypts"
+        },
+        {
+          "id": "g3_2_1",
+          "name": "Infested Barrens"
+        },
+        {
+          "id": "g3_7",
+          "name": "Azak Bog"
+        },
+        {
+          "id": "g3_5",
+          "name": "Chimeral Wetlands"
+        },
+        {
+          "id": "g3_6_1",
+          "name": "Jiquani's Machinarium"
+        },
+        {
+          "id": "g3_10",
+          "name": "Temple of Chaos"
+        },
+        {
+          "id": "g3_6_2",
+          "name": "Jiquani's Sanctum"
+        },
+        {
+          "id": "g3_2_2",
+          "name": "Matlan Waterways"
+        },
+        {
+          "id": "g3_8",
+          "name": "Drowned City"
+        },
+        {
+          "id": "g3_9",
+          "name": "Molten Vault"
+        },
+        {
+          "id": "g3_11",
+          "name": "Apex of Filth"
+        },
+        {
+          "id": "g3_12",
+          "name": "Temple of Kopec"
+        },
+        {
+          "id": "g3_14",
+          "name": "Utzaal"
+        },
+        {
+          "id": "g3_16",
+          "name": "Aggorat"
+        },
+        {
+          "id": "g3_17",
+          "name": "Black Chambers"
+        }
+      ]
+    },
+    {
+      "actNumber": 4,
+      "actName": "The Karui Shores",
+      "zones": [
+        {
+          "id": "g4_town",
+          "name": "Kingsmarch"
+        },
+        {
+          "id": "HideoutShoreline",
+          "name": "Shoreline Hideout"
+        },
+        {
+          "id": "g4_2_1",
+          "name": "Kedge Bay"
+        },
+        {
+          "id": "g4_2_2",
+          "name": "Journey's End"
+        },
+        {
+          "id": "g4_3_1",
+          "name": "Whakapanu Island"
+        },
+        {
+          "id": "g4_6",
+          "name": "Whakapanu Island"
+        },
+        {
+          "id": "g4_3_2",
+          "name": "Singing Caverns"
+        },
+        {
+          "id": "g4_5_1",
+          "name": "Abandoned Prison"
+        },
+        {
+          "id": "g4_5_2",
+          "name": "Solitary Confinement"
+        },
+        {
+          "id": "g4_1_1",
+          "name": "Isle of Kin"
+        },
+        {
+          "id": "g4_5",
+          "name": "Isle of Kin"
+        },
+        {
+          "id": "g4_1_2",
+          "name": "Volcanic Warrens"
+        },
+        {
+          "id": "g4_5_1",
+          "name": "Volcanic Warrens"
+        },
+        {
+          "id": "g4_7",
+          "name": "Singing Caverns"
+        },
+        {
+          "id": "g4_7",
+          "name": "Shrike Island"
+        },
+        {
+          "id": "g4_4_1",
+          "name": "Eye of Hinekora"
+        },
+        {
+          "id": "g4_4_2",
+          "name": "Halls of the Dead"
+        },
+        {
+          "id": "g4_4_3",
+          "name": "Trial of the Ancestors"
+        },
+        {
+          "id": "g4_8b",
+          "name": "Arastas (hostile)"
+        },
+        {
+          "id": "g4_10_1",
+          "name": "Arastas (hostile)"
+        },
+        {
+          "id": "g4_10",
+          "name": "The Excavation"
+        },
+        {
+          "id": "g4_11_1b",
+          "name": "Ngakanu (hostile)"
+        },
+        {
+          "id": "g4_11_2",
+          "name": "Heart of the Tribe"
+        }
+      ]
+    },
+    {
+      "actNumber": 5,
+      "actName": "Interlude: Ogham",
+      "zones": [
+        {
+          "id": "p1_town",
+          "name": "The Refuge"
+        },
+        {
+          "id": "p1_1",
+          "name": "Scorched Farmlands"
+        },
+        {
+          "id": "p1_2",
+          "name": "Stones of Serle"
+        },
+        {
+          "id": "p1_3",
+          "name": "The Blackwood"
+        },
+        {
+          "id": "p1_4",
+          "name": "Holten"
+        },
+        {
+          "id": "p1_5",
+          "name": "Wolvenhold"
+        },
+        {
+          "id": "p1_6",
+          "name": "Holten Estate"
+        }
+      ]
+    },
+    {
+      "actNumber": 6,
+      "actName": "Interlude: Vastiri",
+      "zones": [
+        {
+          "id": "p2_town",
+          "name": "The Khari Bazaar"
+        },
+        {
+          "id": "p2_1",
+          "name": "The Khari Crossing"
+        },
+        {
+          "id": "p2_3",
+          "name": "Sel Khari Sanctuary"
+        },
+        {
+          "id": "p2_5",
+          "name": "The Galai Gates"
+        },
+        {
+          "id": "p2_6",
+          "name": "Qimah"
+        },
+        {
+          "id": "p2_7",
+          "name": "Qimah Reservoir"
+        }
+      ]
+    },
+    {
+      "actNumber": 7,
+      "actName": "Interlude: Mount Kriar",
+      "zones": [
+        {
+          "id": "p3_town",
+          "name": "The Glade"
+        },
+        {
+          "id": "p3_1",
+          "name": "Ashen Forest"
+        },
+        {
+          "id": "p3_2",
+          "name": "Kriar Village"
+        },
+        {
+          "id": "p3_3",
+          "name": "Glacial Tarn"
+        },
+        {
+          "id": "p3_4",
+          "name": "Howling Caves"
+        },
+        {
+          "id": "p3_5",
+          "name": "Kriar Peaks"
+        },
+        {
+          "id": "p3_6",
+          "name": "Etched Ravine"
+        },
+        {
+          "id": "p3_7",
+          "name": "The Cuachic Vault"
+        },
+        {
+          "id": "g4_town",
+          "name": "Kingsmarch"
+        },
+        {
+          "id": "g_endgame_town",
+          "name": "The Ziggurat Refuge"
+        }
+      ]
+    }
+  ]
+}

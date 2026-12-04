@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Edgar — Design 1 Vector &amp; Workshop</title>
+<style>
+  :root { --bg: #121215; --card: #1a1a1f; --border: rgba(255,255,255,0.09); --text: #efe7dc; --muted: #9c958d; }
+  body.light { --bg: #f1efe9; --card: #ffffff; --border: rgba(0,0,0,0.12); --text: #1b1a18; --muted: #66605a; }
+  body { margin: 0; padding: 32px; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); transition: background 0.2s; }
+  header { max-width: 1240px; margin: 0 auto 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  h1 { margin: 0; font-size: 20px; font-weight: 600; }
+  p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+  .controls button { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 13px; margin-left: 6px; }
+  .grid { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+  .card.wide { grid-column: span 2; }
+  .stage { min-height: 220px; display: flex; align-items: center; justify-content: center; border-radius: 10px; padding: 20px; background: rgba(0,0,0,0.22); }
+  body.light .stage { background: #26252b; }
+  .stage.checker { background-image: linear-gradient(45deg, #2b2b30 25%, transparent 25%), linear-gradient(-45deg, #2b2b30 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #2b2b30 75%), linear-gradient(-45deg, transparent 75%, #2b2b30 75%); background-size: 20px 20px; background-position: 0 0, 0 10px, 10px -10px, -10px 0; background-color: #202024; }
+  .stage img { max-width: 100%; max-height: 240px; object-fit: contain; }
+  .meta { display: flex; justify-content: space-between; align-items: baseline; }
+  .title { font-weight: 600; font-size: 14px; }
+  .file { font-family: ui-monospace, monospace; font-size: 12px; color: #c89b54; }
+  .desc { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.45; }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Edgar — Design_1 Vectorization &amp; Workshop Variations</h1>
+      <p>Clean multi-contour vector traces + curated layout &amp; palette options.</p>
+    </div>
+    <div class="controls">
+      <button onclick="document.body.classList.remove('light'); document.querySelectorAll('.stage').forEach(s=>s.classList.remove('checker'))">Dark Stage</button>
+      <button onclick="document.body.classList.add('light'); document.querySelectorAll('.stage').forEach(s=>s.classList.remove('checker'))">Light Surface</button>
+      <button onclick="document.querySelectorAll('.stage').forEach(s=>s.classList.add('checker'))">Transparency Grid</button>
+    </div>
+  </header>
+  <main class="grid">
+    <section class="card">
+      <div class="meta"><span class="title">01 · Faithful Design_1 Vector</span><span class="file">01-design1-vector.svg</span></div>
+      <div class="stage"><img src="01-design1-vector.svg" alt="Original vector"></div>
+      <p class="desc">Exact vectorization of Design_1 with preserved gothic serif corners, counter holes, and perched crow silhouette on transparent background.</p>
+    </section>
+    <section class="card">
+      <div class="meta"><span class="title">02 · Brass Accent Wordmark</span><span class="file">02-design1-brass.svg</span></div>
+      <div class="stage"><img src="02-design1-brass.svg" alt="Brass accent"></div>
+      <p class="desc">Adds Edgar's glowing amber eye on the perched crow, a tapered aged-brass hairline divider, and small-caps serif subtitle.</p>
+    </section>
+    <section class="card">
+      <div class="meta"><span class="title">04 · Monogram Emblem Badge</span><span class="file">04-emblem-monogram.svg</span></div>
+      <div class="stage"><img src="04-emblem-monogram.svg" alt="Monogram emblem"></div>
+      <p class="desc">Compact circular badge combining the vectorized gothic E with a brass-toned perched crow for stickers, avatars, and favicons.</p>
+    </section>
+    <section class="card">
+      <div class="meta"><span class="title">03 · Horizontal Hero Banner (Preview)</span><span class="file">03-banner-horizontal.svg</span></div>
+      <div class="stage"><img src="03-banner-horizontal.svg" alt="Horizontal banner"></div>
+      <p class="desc">Wide 1200×340 obsidian plaque lockup pairing the circular crow medallion with the full Edgar wordmark — sized for GitHub README hero headers.</p>
+    </section>
+  </main>
+</body>
+</html>
