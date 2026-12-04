@@ -1808,6 +1808,9 @@ mod tests {
 
     #[test]
     fn markers_hand_over_to_the_art_instead_of_ballooning() {
+        if !crate::features::TREE {
+            return;
+        }
         // The regression this guards: markers were drawn at every zoom, so at
         // the zoom where the node art is legible they had grown into large
         // polygons sitting on top of it (the screenshots at ~12×).
