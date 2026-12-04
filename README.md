@@ -139,9 +139,9 @@ tag plus commit are embedded in the binary. The **Settings → About** card show
 `Build: v<version> · <commit>`; the Diagnostics **Copy report** includes the full commit.
 
 ```powershell
-# From a clean, committed tree whose app/Cargo.toml version is 0.8.4:
-git tag -a v0.8.4 -m "Edgar 0.8.4"
-git push origin v0.8.4
+# From a clean, committed tree whose app/Cargo.toml version is 0.8.5:
+git tag -a v0.8.5 -m "Edgar 0.8.5"
+git push origin v0.8.5
 
 powershell -ExecutionPolicy Bypass -File .\tools\release.ps1
 ```

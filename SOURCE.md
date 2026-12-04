@@ -21,13 +21,13 @@ The binary records that identity:
 To check a binary:
 
 ```powershell
-git rev-parse "v0.8.4^{commit}"   # must equal the commit in BUILD.txt / About
+git rev-parse "v0.8.5^{commit}"   # must equal the commit in BUILD.txt / About
 ```
 
 ## Where the complete source is
 
 1. This repository at the release tag, e.g.
-   <https://github.com/NehuenD/EdgarPoE2/tree/v0.8.4>. The release script also writes
+   <https://github.com/NehuenD/EdgarPoE2/tree/v0.8.5>. The release script also writes
    `dist/Edgar-<version>-source.zip` with `git archive` from that tag.
 2. The pinned third-party inputs, fetched reproducibly by `tools/bootstrap.ps1`:
    - **Rune:** <https://github.com/anomalyco/rune> at commit
