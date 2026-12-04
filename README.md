@@ -41,7 +41,7 @@ The build is unsigned, so Windows may warn the first time. Click "More info", th
 
 - Reads `Client.txt` for campaign and split tracking; reads clipboard or screen (Windows OCR) only on hotkey.
 - Does not read or inject into game memory.
-- Runs locally in the current build with no sockets opened, no account login, no telemetry, and no update checks.
+- Online features are disabled in this build: runs locally with no telemetry, no account login, and no update checks.
 - Settings, state, and logs are stored locally in `%APPDATA%\Edgar`.
 
 ## Build from source

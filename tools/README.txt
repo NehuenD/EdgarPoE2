@@ -48,8 +48,7 @@ bindings are reported rather than silently ignored.
 Data & Privacy
 --------------
 
-This build runs locally on your PC: no sockets are opened, and nothing leaves your machine
-(no account login, no telemetry, no update checks).
+This build runs locally on your PC with online features disabled (no telemetry, no account login, no update checks).
 
 
 Where files go
