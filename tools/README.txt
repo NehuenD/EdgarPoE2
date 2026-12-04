@@ -11,7 +11,7 @@ Double-click Edgar.exe. The control window opens above the game and can be moved
 and typed into; overlays toggle on with hotkeys or from the dock.
 
 Everything is self-contained in this folder: the campaign route, regex presets, crafting
-catalogue, Well of Souls catalogue, and passive tree data are compiled into the executable.
+catalogue, and Well of Souls catalogue are compiled into the executable.
 Delete the folder to uninstall; there is no installer, service, autostart entry, or registry key.
 
 
@@ -48,8 +48,8 @@ bindings are reported rather than silently ignored.
 Data & Privacy
 --------------
 
-This build runs completely offline and local: nothing leaves your PC (no account login, no
-telemetry, no update checks).
+This build runs locally on your PC: no sockets are opened, and nothing leaves your machine
+(no account login, no telemetry, no update checks).
 
 
 Where files go

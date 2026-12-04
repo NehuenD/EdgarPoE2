@@ -31,7 +31,7 @@ The build is unsigned, so Windows may warn the first time. Click "More info", th
 ## Features
 
 - **Campaign** — Route tracker and click-through HUD following `Client.txt`, with a timed zone-story companion
-- **Builds** — Path of Building code import, gear comparison, and passive/gem summary
+- **Builds** — Path of Building code import, gear comparison, and skill gem setup
 - **Search** — Saved regex presets (`Shift+1..8`) and modifier search composer (Tablets, Waystones, Relics, Vendor)
 - **Crafting, Filter & Reference** — Weighted crafting bench (Roll, Chaos, Exalt, Annul, Desecrate, Omens, 1,000× Chaos sim), loot filter editor, chat macros (`Ctrl+Shift+1..9`), and local Markdown guides viewer
 - **Capture** — Screen OCR scanner and Well of Souls modifier matcher (`Ctrl+F12`)
@@ -41,7 +41,7 @@ The build is unsigned, so Windows may warn the first time. Click "More info", th
 
 - Reads `Client.txt` for campaign and split tracking; reads clipboard or screen (Windows OCR) only on hotkey.
 - Does not read or inject into game memory.
-- Runs completely local/offline in the current build (no sockets opened; Economy & Trade2 tools are gated off in `app/src/features.rs`).
+- Runs locally in the current build with no sockets opened, no account login, no telemetry, and no update checks.
 - Settings, state, and logs are stored locally in `%APPDATA%\Edgar`.
 
 ## Build from source
@@ -180,7 +180,6 @@ built from the tag.
 
 ## Known issues
 
-- **Hidden unrevised features:** Passive Skill Tree (`Ctrl+3`), Liquids anoint calculator, Class/Ascendancy picker (`Shift+K`), Economy & Trade2 (`Ctrl+E`), and Crafting Essences (`CRAFT-1` in `app/src/crafting.rs` — every essence-sourced modifier carries only a `default: 0` spawn weight with no essence-to-base mapping) are hidden behind feature gates in `app/src/features.rs` (see [docs/feature-gating.md](docs/feature-gating.md)). Tree-based features are disabled pending a clear data license.
 - **Live-screen tests are opt-in.** The tests that capture the desktop run only when
   `EDGAR_SCREEN_TESTS=1`. Outside an interactive session the desktop calls fault rather than
   return an error, and `cargo test` should not read a contributor's screen by default.
