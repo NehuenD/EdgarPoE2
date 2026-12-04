@@ -69,6 +69,39 @@ $CargoHome = Join-Path $DepsDir "cargo-home"
 New-Item -ItemType Directory -Force -Path $CargoHome | Out-Null
 $env:CARGO_HOME = $CargoHome
 
+# Remap local host/home/checkout/vendor paths so release binaries never embed
+# personal filesystem paths. Use CARGO_ENCODED_RUSTFLAGS (0x1f separated) so
+# paths containing spaces are preserved cleanly.
+$RuneDir = Join-Path $DepsDir "rune"
+$VendorDir = Join-Path $DepsDir "vendor"
+$VendorUnnormDir = Join-Path (Join-Path $AppDir "..") ".deps\vendor"
+$rustFlags = @()
+if ($env:CARGO_ENCODED_RUSTFLAGS) {
+    $rustFlags += $env:CARGO_ENCODED_RUSTFLAGS.Split([char]0x1f) | Where-Object { $_ }
+} elseif ($env:RUSTFLAGS) {
+    $rustFlags += ($env:RUSTFLAGS.Trim() -split '\s+') | Where-Object { $_ }
+}
+Remove-Item Env:RUSTFLAGS -ErrorAction SilentlyContinue
+
+$remapPairs = @()
+if ($env:USERPROFILE) { $remapPairs += ,@($env:USERPROFILE, "~") }
+$remapPairs += ,@($RepoRoot, ".")
+$remapPairs += ,@($CargoHome, ".deps/cargo-home")
+$remapPairs += ,@($RuneDir, ".deps/rune")
+$remapPairs += ,@($VendorDir, ".deps/vendor")
+$remapPairs += ,@($VendorUnnormDir, ".deps/vendor")
+foreach ($pair in $remapPairs) {
+    $from = $pair[0]
+    $to = $pair[1]
+    if (-not $from) { continue }
+    $rustFlags += "--remap-path-prefix=$from=$to"
+    $slashFrom = $from.Replace('\', '/')
+    if ($slashFrom -ne $from) {
+        $rustFlags += "--remap-path-prefix=$slashFrom=$to"
+    }
+}
+$env:CARGO_ENCODED_RUSTFLAGS = ($rustFlags -join [char]0x1f)
+
 # cargo writes progress and warnings to stderr. Redirect to files so a warning
 # cannot become a terminating error under $ErrorActionPreference = 'Stop'.
 function Invoke-Cargo([string]$Label, [string[]]$Arguments) {
