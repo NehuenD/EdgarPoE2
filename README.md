@@ -20,7 +20,9 @@ Windows desktop companion and overlay tool for Path of Exile 2, built with Rust 
   <a href="#disclaimer">Disclaimer</a>
 </p>
 
-> **TODO:** New screenshots of the current UI are needed before launch (previous screenshots in `docs/screenshots/` were removed).
+<p align="center">
+  <img alt="Edgar campaign overlay and quick-access dock in Path of Exile 2" src="docs/screenshots/overlay-ingame.jpg" width="820">
+</p>
 
 ## Download
 
