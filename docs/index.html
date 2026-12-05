@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edgar: a companion for Path of Exile 2</title>
+  <meta name="description" content="Edgar is a free, open-source Windows companion and overlay tool for Path of Exile 2, built with Rust and Rune. Campaign HUD, PoB import, regex presets, crafting bench, loot filter editor, and OCR scanner.">
+  <meta property="og:title" content="Edgar: a companion for Path of Exile 2">
+  <meta property="og:description" content="Free, open-source Windows companion and overlay tool for Path of Exile 2. Reads Client.txt locally, no game memory reading, no account login, no telemetry.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nehuend.github.io/EdgarPoE2/">
+  <meta property="og:image" content="https://nehuend.github.io/EdgarPoE2/site/mascot.png">
+  <link rel="icon" type="image/svg+xml" href="brand/04-emblem-monogram.svg">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="#top" aria-label="Edgar home">
+        <img src="brand/04-emblem-monogram.svg" alt="" width="30" height="30">
+        <span>Edgar</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#features">What it does</a></li>
+          <li class="nav-hide-sm"><a href="#privacy">Privacy</a></li>
+          <li><a href="#install">Install</a></li>
+          <li class="nav-hide-sm"><a href="https://github.com/NehuenD/EdgarPoE2">GitHub</a></li>
+          <li><a class="nav-cta" href="https://github.com/NehuenD/EdgarPoE2/releases/latest">Download</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Windows 10/11 x64 · Open Source · MIT
+          </span>
+          <img
+            class="hero-wordmark"
+            src="brand/02-design1-brass.svg"
+            alt="Edgar wordmark with perched raven emblem"
+            width="390"
+            height="145"
+          >
+          <h1 class="hero-tagline" id="hero-heading">A companion for Path of Exile 2.</h1>
+          <p class="hero-lead">
+            A quiet, local Windows overlay built in Rust and Rune. Keep your campaign route, build gear notes, saved regex shelves, crafting bench, and OCR scanner a keystroke away, without accounts or clutter.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/NehuenD/EdgarPoE2/releases/latest">
+              Download latest release
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/NehuenD/EdgarPoE2">
+              View source on GitHub
+            </a>
+          </div>
+          <p class="hero-meta">
+            No installer, no signup, no telemetry. <a href="https://github.com/NehuenD/EdgarPoE2/releases">All releases</a> · <a href="https://ko-fi.com/nehuend">Support on Ko-fi</a>
+          </p>
+        </div>
+
+        <aside class="hud-stage" aria-label="Interactive HTML and CSS preview of the Edgar overlay HUD">
+          <div class="stage-header">
+            <span>Overlay Preview</span>
+            <span class="stage-badge">Client.txt synced</span>
+          </div>
+
+          <div class="hud-stack">
+            <div class="hud-dock" aria-label="Quick-access dock preview">
+              <div class="dock-icons" aria-hidden="true">
+                <span class="dock-btn is-active" title="Campaign HUD">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2.5 12.5h3v-3h3v-3h3v-3h2"/>
+                  </svg>
+                </span>
+                <span class="dock-btn" title="Notes">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="8" cy="8" r="5.5"/><path d="M8 7.5v3M8 5.2h.01"/>
+                  </svg>
+                </span>
+                <span class="dock-btn" title="Regex search">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="7" cy="7" r="4.2"/><path d="M10.4 10.4L13.5 13.5"/>
+                  </svg>
+                </span>
+                <span class="dock-btn" title="Guides">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2.5 4h4l1.5 1 1.5-1h4v8.5h-4l-1.5 1-1.5-1h-4z"/>
+                  </svg>
+                </span>
+                <span class="dock-btn" title="Speedrun timer">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5.5 3.5l7 4.5-7 4.5z"/>
+                  </svg>
+                </span>
+                <span class="dock-btn" title="Crafting bench">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h8M8 4v8.5"/>
+                  </svg>
+                </span>
+              </div>
+
+              <div class="dock-regex" role="group" aria-label="Saved regex slots 1 to 8">
+                <span class="regex-label">REGEX</span>
+                <button type="button" class="regex-chip" data-slot="1" aria-pressed="true">1</button>
+                <button type="button" class="regex-chip" data-slot="2" aria-pressed="false">2</button>
+                <button type="button" class="regex-chip" data-slot="3" aria-pressed="false">3</button>
+                <button type="button" class="regex-chip" data-slot="4" aria-pressed="false">4</button>
+                <button type="button" class="regex-chip" data-slot="5" aria-pressed="false">5</button>
+                <button type="button" class="regex-chip" data-slot="6" aria-pressed="false">6</button>
+                <button type="button" class="regex-chip" data-slot="7" aria-pressed="false">7</button>
+                <button type="button" class="regex-chip" data-slot="8" aria-pressed="false">8</button>
+              </div>
+            </div>
+
+            <div class="hud-card">
+              <div class="hud-zone" id="hud-zone">ACT 3 · Ziggurat Encampment · LV 40</div>
+              <div class="hud-step" id="hud-step">GO DOWN STAIRS, TALK TO ALVA</div>
+              <div class="hud-progress-row">
+                <span class="hud-count" id="hud-count">1 of 2</span>
+                <div class="hud-bar" role="progressbar" aria-label="Zone step progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" id="hud-bar">
+                  <span class="hud-bar-fill" id="hud-bar-fill"></span>
+                </div>
+              </div>
+              <p class="hud-next" id="hud-next">then: Enter Drowned City</p>
+
+              <div class="hud-footer">
+                <span class="hud-status" id="hud-status" aria-live="polite">Slot 1 ready: Shift+1 pastes regex</span>
+                <div class="hud-controls">
+                  <button type="button" class="hud-mini-btn" id="hud-prev" aria-label="Previous preview step">Prev</button>
+                  <button type="button" class="hud-mini-btn" id="hud-next-btn" aria-label="Next preview step">Next</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">What it does</p>
+            <h2 class="section-title" id="features-heading">Built for the run, not the browser tab</h2>
+          </div>
+          <p class="section-note">
+            Every tool below ships enabled in the current release and stays out of your way until you call it.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <div class="card-top">
+              <h3>Campaign route &amp; HUD</h3>
+              <span class="kbd">F2 / F3</span>
+            </div>
+            <p>
+              Click-through step tracker synced to <code>Client.txt</code>, with automatic zone progression and a timed zone-story companion.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Path of Building import</h3>
+              <span class="kbd">F12</span>
+            </div>
+            <p>
+              Paste a Path of Building export code to inspect your skill gem setup and compare hovered in-game items against your planned gear.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Regex presets &amp; search</h3>
+              <span class="kbd">Shift+1..8</span>
+            </div>
+            <p>
+              Build modifier searches for Tablets, Waystones, Relics, and Vendors, and paste any of eight saved regex slots straight into search.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Crafting bench</h3>
+              <span class="kbd">Ctrl+7</span>
+            </div>
+            <p>
+              Weighted local crafting simulator supporting Roll, Chaos, Exalt, Annul, Desecrate, Omens, locks, clipboard import, and 1,000x Chaos trials.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Loot filter &amp; chat macros</h3>
+              <span class="kbd">Ctrl+Shift+1..9</span>
+            </div>
+            <p>
+              Toggle and back up managed loot filter rules cleanly, and send up to nine custom chat macros only while Path of Exile 2 has focus.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>OCR scanner &amp; Well of Souls</h3>
+              <span class="kbd">Ctrl+F12</span>
+            </div>
+            <p>
+              Capture any screen region with built-in Windows OCR and decode Well of Souls desecration modifier choices in place.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Notes, timer &amp; whiteboard</h3>
+              <span class="kbd">F5 / F6 / F10</span>
+            </div>
+            <p>
+              Scratchpad notes with checklists, a zone-aware speedrun timer with personal bests, and a quick overlay whiteboard for boss or layout marks.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Guides &amp; selection wheel</h3>
+              <span class="kbd">F9 / F11</span>
+            </div>
+            <p>
+              Read local Markdown guides without leaving the window, jump between overlays with a radial wheel, or glance at the live keybinding map.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>Diagnostics &amp; hotkeys</h3>
+              <span class="kbd">F1 / Ctrl+F1</span>
+            </div>
+            <p>
+              Customize every hotkey in Settings with live duplicate checks, hide everything instantly with panic hide, and copy a clean Diagnostics report.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy" aria-labelledby="privacy-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">How it works</p>
+            <h2 class="section-title" id="privacy-heading">Local by habit, transparent by design</h2>
+          </div>
+          <p class="section-note">
+            Edgar keeps its beak out of game memory and out of your personal accounts.
+          </p>
+        </div>
+
+        <div class="privacy-grid">
+          <ul class="privacy-list">
+            <li><span><strong>Reads <code>Client.txt</code> locally</strong> to follow zone transitions, campaign progress, and speedrun splits.</span></li>
+            <li><span><strong>OCR and clipboard only on hotkey:</strong> Edgar reads your screen via Windows OCR or inspects a hovered item only when you press its shortcut.</span></li>
+            <li><span><strong>No game memory reading or injection:</strong> Edgar never hooks into the game process or modifies game files.</span></li>
+            <li><span><strong>No account login, no telemetry, no update checks:</strong> online features are disabled in this build, so Edgar runs locally on your PC.</span></li>
+            <li><span><strong>Inspectable local files:</strong> settings, progress, notes, and logs live in <code>%APPDATA%\Edgar</code>.</span></li>
+          </ul>
+
+          <div class="mascot-card">
+            <div class="mascot-frame">
+              <img
+                id="edgar-mascot"
+                src="site/mascot.png"
+                data-open="site/mascot.png"
+                data-blink="site/mascot_blink.png"
+                alt="Edgar the raven mascot"
+                width="88"
+                height="88"
+              >
+            </div>
+            <p class="mascot-quote">"Quoth the raven: check your resistances before Act 3."</p>
+            <p class="mascot-caption">Edgar perches quietly in the corner until you summon him.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="install" aria-labelledby="install-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Install &amp; update</p>
+            <h2 class="section-title" id="install-heading">Unzip, run, and keep your settings</h2>
+          </div>
+          <p class="section-note">
+            Portable Windows 10/11 (x64) folder. Delete the folder to uninstall.
+          </p>
+        </div>
+
+        <div class="install-grid">
+          <article class="install-card">
+            <span class="step-num">1</span>
+            <h3>Unzip and run</h3>
+            <p>
+              Download the latest <code>Edgar-x.y.z.zip</code> from Releases, extract it anywhere on your PC, and double-click <code>Edgar.exe</code>.
+            </p>
+          </article>
+
+          <article class="install-card">
+            <span class="step-num">2</span>
+            <h3>Windows SmartScreen</h3>
+            <p>
+              The binary is unsigned, so Windows SmartScreen may warn on first launch. Click <strong>More info</strong>, then <strong>Run anyway</strong>, or build from source with <code>tools\build.ps1</code>.
+            </p>
+          </article>
+
+          <article class="install-card">
+            <span class="step-num">3</span>
+            <h3>Updating</h3>
+            <p>
+              To update, download the latest release zip and replace the folder. Your settings, campaign progress, notes, and guides stay safe in <code>%APPDATA%\Edgar</code>.
+            </p>
+          </article>
+        </div>
+
+        <div class="links-strip">
+          <p>Edgar is free and open source. If it saves you a few alt-tabs on league start, a coffee keeps it going.</p>
+          <div class="links-row">
+            <a class="btn btn-primary" href="https://github.com/NehuenD/EdgarPoE2/releases/latest">Download</a>
+            <a class="btn btn-secondary" href="https://github.com/NehuenD/EdgarPoE2">GitHub repo</a>
+            <a class="btn btn-secondary" href="https://github.com/NehuenD/EdgarPoE2/releases">Releases</a>
+            <a class="btn btn-secondary" href="https://ko-fi.com/nehuend">Ko-fi</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>
+        Source code licensed under the <a href="https://github.com/NehuenD/EdgarPoE2/blob/main/LICENSE">MIT License</a>.
+        See <a href="https://github.com/NehuenD/EdgarPoE2/blob/main/ASSETS.md">ASSETS.md</a> for branding notices and
+        <a href="https://github.com/NehuenD/EdgarPoE2/blob/main/THIRD_PARTY_LICENSES">THIRD_PARTY_LICENSES</a> for dependency and font notices.
+      </p>
+      <p class="footer-disclaimer">
+        This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var steps = [
+        {
+          zone: "ACT 3 · Ziggurat Encampment · LV 40",
+          step: "GO DOWN STAIRS, TALK TO ALVA",
+          count: "1 of 2",
+          pct: 50,
+          next: "then: Enter Drowned City"
+        },
+        {
+          zone: "ACT 3 · Ziggurat Encampment · LV 40",
+          step: "ENTER DROWNED CITY",
+          count: "2 of 2",
+          pct: 100,
+          next: "then: Find the Apex of Filth waypoint"
+        }
+      ];
+      var slotHints = {
+        "1": "Slot 1: Waystone tier 15-16 safe mods",
+        "2": "Slot 2: Waystone pack size & rarity",
+        "3": "Slot 3: Tablet breach & delirium",
+        "4": "Slot 4: Relic honour resistance",
+        "5": "Slot 5: Vendor movement speed boots",
+        "6": "Slot 6: Vendor spirit & resistances",
+        "7": "Slot 7: Flask & charm quick filter",
+        "8": "Slot 8: Custom saved preset"
+      };
+
+      var idx = 0;
+      var zoneEl = document.getElementById("hud-zone");
+      var stepEl = document.getElementById("hud-step");
+      var countEl = document.getElementById("hud-count");
+      var barEl = document.getElementById("hud-bar");
+      var fillEl = document.getElementById("hud-bar-fill");
+      var nextEl = document.getElementById("hud-next");
+      var statusEl = document.getElementById("hud-status");
+
+      function renderStep() {
+        var s = steps[idx];
+        zoneEl.textContent = s.zone;
+        stepEl.textContent = s.step;
+        countEl.textContent = s.count;
+        fillEl.style.width = s.pct + "%";
+        barEl.setAttribute("aria-valuenow", String(s.pct));
+        nextEl.textContent = s.next;
+      }
+
+      document.getElementById("hud-prev").addEventListener("click", function () {
+        idx = (idx + steps.length - 1) % steps.length;
+        renderStep();
+        statusEl.textContent = "Step " + (idx + 1) + " of " + steps.length + " (Shift+F3)";
+      });
+
+      document.getElementById("hud-next-btn").addEventListener("click", function () {
+        idx = (idx + 1) % steps.length;
+        renderStep();
+        statusEl.textContent = "Step " + (idx + 1) + " of " + steps.length + " (F3)";
+      });
+
+      var chips = document.querySelectorAll(".regex-chip");
+      for (var i = 0; i < chips.length; i++) {
+        chips[i].addEventListener("click", function (ev) {
+          var btn = ev.currentTarget;
+          for (var j = 0; j < chips.length; j++) {
+            chips[j].setAttribute("aria-pressed", chips[j] === btn ? "true" : "false");
+          }
+          var slot = btn.getAttribute("data-slot");
+          statusEl.textContent = slotHints[slot] || ("Slot " + slot + " ready");
+        });
+      }
+
+      var mascot = document.getElementById("edgar-mascot");
+      if (mascot) {
+        var openSrc = mascot.getAttribute("data-open");
+        var blinkSrc = mascot.getAttribute("data-blink");
+        function blinkOnce() {
+          mascot.src = blinkSrc;
+          window.setTimeout(function () {
+            mascot.src = openSrc;
+          }, 160);
+        }
+        mascot.addEventListener("mouseenter", blinkOnce);
+      }
+    })();
+  </script>
+</body>
+</html>
