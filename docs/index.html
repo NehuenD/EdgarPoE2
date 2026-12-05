@@ -51,7 +51,7 @@
           >
           <h1 class="hero-tagline" id="hero-heading">A companion for Path of Exile 2.</h1>
           <p class="hero-lead">
-            A quiet, local Windows overlay built in Rust and Rune. Keep your campaign route, build gear notes, saved regex shelves, crafting bench, and OCR scanner a keystroke away, without accounts or clutter.
+            A quiet, local Windows overlay built in Rust and Rune. Keep your campaign route, build gear notes, saved regex shelves, crafting bench, and OCR scanner close at hand, without accounts or clutter.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://github.com/NehuenD/EdgarPoE2/releases/latest">
@@ -132,7 +132,7 @@
               <p class="hud-next" id="hud-next">then: Enter Drowned City</p>
 
               <div class="hud-footer">
-                <span class="hud-status" id="hud-status" aria-live="polite">Slot 1 ready: Shift+1 pastes regex</span>
+                <span class="hud-status" id="hud-status" aria-live="polite">Slot 1 ready: click a slot to paste</span>
                 <div class="hud-controls">
                   <button type="button" class="hud-mini-btn" id="hud-prev" aria-label="Previous preview step">Prev</button>
                   <button type="button" class="hud-mini-btn" id="hud-next-btn" aria-label="Next preview step">Next</button>
@@ -158,92 +158,65 @@
 
         <div class="feature-grid">
           <article class="card">
-            <div class="card-top">
-              <h3>Campaign route &amp; HUD</h3>
-              <span class="kbd">F2 / F3</span>
-            </div>
+            <h3>Campaign route &amp; HUD</h3>
             <p>
               Click-through step tracker synced to <code>Client.txt</code>, with automatic zone progression and a timed zone-story companion.
             </p>
           </article>
 
           <article class="card">
-            <div class="card-top">
-              <h3>Path of Building import</h3>
-              <span class="kbd">F12</span>
-            </div>
+            <h3>Path of Building import</h3>
             <p>
               Paste a Path of Building export code to inspect your skill gem setup and compare hovered in-game items against your planned gear.
             </p>
           </article>
 
           <article class="card">
-            <div class="card-top">
-              <h3>Regex presets &amp; search</h3>
-              <span class="kbd">Shift+1..8</span>
-            </div>
+            <h3>Regex presets &amp; search</h3>
             <p>
               Build modifier searches for Tablets, Waystones, Relics, and Vendors, and paste any of eight saved regex slots straight into search.
             </p>
           </article>
 
           <article class="card">
-            <div class="card-top">
-              <h3>Crafting bench</h3>
-              <span class="kbd">Ctrl+7</span>
-            </div>
+            <h3>Crafting bench</h3>
             <p>
               Weighted local crafting simulator supporting Roll, Chaos, Exalt, Annul, Desecrate, Omens, locks, clipboard import, and 1,000x Chaos trials.
             </p>
           </article>
 
           <article class="card">
-            <div class="card-top">
-              <h3>Loot filter &amp; chat macros</h3>
-              <span class="kbd">Ctrl+Shift+1..9</span>
-            </div>
+            <h3>Loot filter &amp; chat macros</h3>
             <p>
               Toggle and back up managed loot filter rules cleanly, and send up to nine custom chat macros only while Path of Exile 2 has focus.
             </p>
           </article>
 
           <article class="card">
-            <div class="card-top">
-              <h3>OCR scanner &amp; Well of Souls</h3>
-              <span class="kbd">Ctrl+F12</span>
-            </div>
+            <h3>OCR scanner &amp; Well of Souls</h3>
             <p>
               Capture any screen region with built-in Windows OCR and decode Well of Souls desecration modifier choices in place.
             </p>
           </article>
 
           <article class="card">
-            <div class="card-top">
-              <h3>Notes, timer &amp; whiteboard</h3>
-              <span class="kbd">F5 / F6 / F10</span>
-            </div>
+            <h3>Notes, timer &amp; whiteboard</h3>
             <p>
               Scratchpad notes with checklists, a zone-aware speedrun timer with personal bests, and a quick overlay whiteboard for boss or layout marks.
             </p>
           </article>
 
           <article class="card">
-            <div class="card-top">
-              <h3>Guides &amp; selection wheel</h3>
-              <span class="kbd">F9 / F11</span>
-            </div>
+            <h3>Guides &amp; selection wheel</h3>
             <p>
-              Read local Markdown guides without leaving the window, jump between overlays with a radial wheel, or glance at the live keybinding map.
+              Read local Markdown guides without leaving the window, and jump between overlays quickly with a customizable radial wheel.
             </p>
           </article>
 
           <article class="card">
-            <div class="card-top">
-              <h3>Diagnostics &amp; hotkeys</h3>
-              <span class="kbd">F1 / Ctrl+F1</span>
-            </div>
+            <h3>Settings &amp; diagnostics</h3>
             <p>
-              Customize every hotkey in Settings with live duplicate checks, hide everything instantly with panic hide, and copy a clean Diagnostics report.
+              Configure overlays and controls in Settings, hide every panel on demand, and copy a clean Diagnostics report when troubleshooting.
             </p>
           </article>
         </div>
@@ -265,7 +238,7 @@
         <div class="privacy-grid">
           <ul class="privacy-list">
             <li><span><strong>Reads <code>Client.txt</code> locally</strong> to follow zone transitions, campaign progress, and speedrun splits.</span></li>
-            <li><span><strong>OCR and clipboard only on hotkey:</strong> Edgar reads your screen via Windows OCR or inspects a hovered item only when you press its shortcut.</span></li>
+            <li><span><strong>OCR and clipboard only on demand:</strong> Edgar reads your screen via Windows OCR or inspects a hovered item only when you trigger it.</span></li>
             <li><span><strong>No game memory reading or injection:</strong> Edgar never hooks into the game process or modifies game files.</span></li>
             <li><span><strong>No account login, no telemetry, no update checks:</strong> online features are disabled in this build, so Edgar runs locally on your PC.</span></li>
             <li><span><strong>Inspectable local files:</strong> settings, progress, notes, and logs live in <code>%APPDATA%\Edgar</code>.</span></li>
@@ -298,7 +271,7 @@
             <h2 class="section-title" id="install-heading">Unzip, run, and keep your settings</h2>
           </div>
           <p class="section-note">
-            Portable Windows 10/11 (x64) folder. Delete the folder to uninstall.
+            Windows 10/11 (x64), no installer. Delete the folder to uninstall.
           </p>
         </div>
 
@@ -329,7 +302,7 @@
         </div>
 
         <div class="links-strip">
-          <p>Edgar is free and open source. If it saves you a few alt-tabs on league start, a coffee keeps it going.</p>
+          <p>Edgar is free and open source. If it saves you a few window switches on league start, a coffee keeps it going.</p>
           <div class="links-row">
             <a class="btn btn-primary" href="https://github.com/NehuenD/EdgarPoE2/releases/latest">Download</a>
             <a class="btn btn-secondary" href="https://github.com/NehuenD/EdgarPoE2">GitHub repo</a>
@@ -369,7 +342,7 @@
           step: "ENTER DROWNED CITY",
           count: "2 of 2",
           pct: 100,
-          next: "then: Find the Apex of Filth waypoint"
+          next: "then: Tag Waypoint, summon Oswald"
         }
       ];
       var slotHints = {
@@ -405,13 +378,13 @@
       document.getElementById("hud-prev").addEventListener("click", function () {
         idx = (idx + steps.length - 1) % steps.length;
         renderStep();
-        statusEl.textContent = "Step " + (idx + 1) + " of " + steps.length + " (Shift+F3)";
+        statusEl.textContent = "Step " + (idx + 1) + " of " + steps.length;
       });
 
       document.getElementById("hud-next-btn").addEventListener("click", function () {
         idx = (idx + 1) % steps.length;
         renderStep();
-        statusEl.textContent = "Step " + (idx + 1) + " of " + steps.length + " (F3)";
+        statusEl.textContent = "Step " + (idx + 1) + " of " + steps.length;
       });
 
       var chips = document.querySelectorAll(".regex-chip");

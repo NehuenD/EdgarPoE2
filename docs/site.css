@@ -585,31 +585,11 @@ a:hover {
   background: var(--raised);
 }
 
-.card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 8px;
-}
-
 .card h3 {
-  margin: 0;
+  margin: 0 0 8px;
   font-size: 1.02rem;
   font-weight: 600;
   color: var(--text-primary);
-}
-
-.kbd {
-  display: inline-block;
-  padding: 2px 7px;
-  border-radius: 5px;
-  background: var(--sunken);
-  border: 1px solid var(--line-strong);
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--accent-soft);
-  white-space: nowrap;
 }
 
 .card p {
